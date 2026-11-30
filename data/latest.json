@@ -1,12 +1,12 @@
 {
-  "generated_at_jst": "2026-11-30T08:31:39.973046+09:00",
-  "generated_at_utc": "2026-11-29T23:31:40.563469+00:00",
+  "generated_at_jst": "2026-11-30T14:17:11.375280+09:00",
+  "generated_at_utc": "2026-11-30T05:17:12.447120+00:00",
   "judgment": {
     "signal": "待ち",
     "overall_score": 0.07,
     "technical_score": 0.14,
     "fundamental_score": 0.0,
-    "override_reason": "重要指標発表が近いためスコアに関わらず待ちと判定"
+    "override_reason": null
   },
   "technical": {
     "reasons": [
@@ -15,26 +15,26 @@
       "MACDがシグナルを下抜け（売り要因）"
     ],
     "indicators": {
-      "price": 159.5399932861328,
-      "sma20": 158.9980484008789,
-      "sma50": 158.31463989257813,
+      "price": 159.53900146484375,
+      "sma20": 158.99799880981445,
+      "sma50": 158.31462005615234,
       "sma200": null,
-      "rsi14": 58.406864946258516,
-      "macd": 0.3597434068076666,
-      "macd_signal": 0.379048892101698,
-      "bb_upper": 160.39930564774878,
-      "bb_mid": 158.9980484008789,
-      "bb_lower": 157.59679115400903,
-      "atr14": 0.8169316789694433
+      "rsi14": 58.40336336686784,
+      "macd": 0.3596723570835536,
+      "macd_signal": 0.37904493558963587,
+      "bb_upper": 160.39917536813869,
+      "bb_mid": 158.99799880981445,
+      "bb_lower": 157.5968222514902,
+      "atr14": 0.8230681720648306
     }
   },
   "fundamental": {
     "reasons": [
       "FRED APIキー未設定のため金利差の自動評価をスキップ",
       "関連ニュース見出しにドル/円方向を示すキーワードなし（中立）",
-      "今後3時間以内の重要指標: JPY BOJ Gov Ueda Speaks (11/29 20:05 UTC)"
+      "直近の重要指標発表なし"
     ],
-    "has_upcoming_event": true
+    "has_upcoming_event": false
   },
   "news": {
     "items": [
@@ -114,42 +114,6 @@
     "caution_window_hours": 3,
     "display_window_hours": 48,
     "events": [
-      {
-        "country": "JPY",
-        "title": "Prelim Industrial Production m/m",
-        "impact": "Low",
-        "time": "2026-11-29T18:50:00-05:00",
-        "forecast": "2.0%",
-        "previous": "2.2%",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "Retail Sales y/y",
-        "impact": "Low",
-        "time": "2026-11-29T18:50:00-05:00",
-        "forecast": "2.7%",
-        "previous": "2.3%",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "BOJ Gov Ueda Speaks",
-        "impact": "High",
-        "time": "2026-11-29T20:05:00-05:00",
-        "forecast": "",
-        "previous": "",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "Housing Starts y/y",
-        "impact": "Low",
-        "time": "2026-11-30T00:00:00-05:00",
-        "forecast": "-6.8%",
-        "previous": "-2.7%",
-        "actual": null
-      },
       {
         "country": "USD",
         "title": "Chicago PMI",
@@ -265,6 +229,24 @@
         "time": "2026-12-01T16:30:00-05:00",
         "forecast": "",
         "previous": "",
+        "actual": null
+      },
+      {
+        "country": "JPY",
+        "title": "Monetary Base y/y",
+        "impact": "Low",
+        "time": "2026-12-01T18:50:00-05:00",
+        "forecast": "-11.2%",
+        "previous": "-13.6%",
+        "actual": null
+      },
+      {
+        "country": "JPY",
+        "title": "Consumer Confidence",
+        "impact": "Low",
+        "time": "2026-12-02T00:00:00-05:00",
+        "forecast": "34.7",
+        "previous": "35.0",
         "actual": null
       }
     ]
