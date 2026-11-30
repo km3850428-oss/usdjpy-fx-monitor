@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2026-11-30T14:17:11.375280+09:00",
-  "generated_at_utc": "2026-11-30T05:17:12.447120+00:00",
+  "generated_at_jst": "2026-12-01T02:51:37.462932+09:00",
+  "generated_at_utc": "2026-11-30T17:51:38.333931+00:00",
   "judgment": {
     "signal": "待ち",
-    "overall_score": 0.07,
-    "technical_score": 0.14,
+    "overall_score": 0.082,
+    "technical_score": 0.165,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(159.00) > SMA50(158.31) でゴールデンクロス状態（買い要因）",
-      "RSI14=58.4で中立圏",
+      "SMA20(159.01) > SMA50(158.32) でゴールデンクロス状態（買い要因）",
+      "RSI14=59.9で中立圏",
       "MACDがシグナルを下抜け（売り要因）"
     ],
     "indicators": {
-      "price": 159.53900146484375,
-      "sma20": 158.99799880981445,
-      "sma50": 158.31462005615234,
+      "price": 159.7050018310547,
+      "sma20": 159.006298828125,
+      "sma50": 158.31794006347656,
       "sma200": null,
-      "rsi14": 58.40336336686784,
-      "macd": 0.3596723570835536,
-      "macd_signal": 0.37904493558963587,
-      "bb_upper": 160.39917536813869,
-      "bb_mid": 158.99799880981445,
-      "bb_lower": 157.5968222514902,
-      "atr14": 0.8230681720648306
+      "rsi14": 59.87221699768266,
+      "macd": 0.37291455153913944,
+      "macd_signal": 0.381693374480753,
+      "bb_upper": 160.42285108396925,
+      "bb_mid": 159.006298828125,
+      "bb_lower": 157.58974657228077,
+      "atr14": 0.8327106368388262
     }
   },
   "fundamental": {
@@ -115,15 +115,6 @@
     "display_window_hours": 48,
     "events": [
       {
-        "country": "USD",
-        "title": "Chicago PMI",
-        "impact": "Low",
-        "time": "2026-11-30T09:45:00-05:00",
-        "forecast": "54.2",
-        "previous": "55.3",
-        "actual": null
-      },
-      {
         "country": "JPY",
         "title": "Unemployment Rate",
         "impact": "Low",
@@ -137,7 +128,7 @@
         "title": "Capital Spending q/y",
         "impact": "Low",
         "time": "2026-11-30T18:50:00-05:00",
-        "forecast": "4.3%",
+        "forecast": "4.2%",
         "previous": "1.6%",
         "actual": null
       },
@@ -247,6 +238,24 @@
         "time": "2026-12-02T00:00:00-05:00",
         "forecast": "34.7",
         "previous": "35.0",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "ADP Non-Farm Employment Change",
+        "impact": "Low",
+        "time": "2026-12-02T08:15:00-05:00",
+        "forecast": "80K",
+        "previous": "86K",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Crude Oil Inventories",
+        "impact": "Low",
+        "time": "2026-12-02T10:30:00-05:00",
+        "forecast": "",
+        "previous": "1.1M",
         "actual": null
       }
     ]
