@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2026-12-01T02:51:37.462932+09:00",
-  "generated_at_utc": "2026-11-30T17:51:38.333931+00:00",
+  "generated_at_jst": "2026-12-01T17:10:35.710610+09:00",
+  "generated_at_utc": "2026-12-01T08:10:36.193141+00:00",
   "judgment": {
     "signal": "待ち",
-    "overall_score": 0.082,
-    "technical_score": 0.165,
+    "overall_score": 0.088,
+    "technical_score": 0.176,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(159.01) > SMA50(158.32) でゴールデンクロス状態（買い要因）",
-      "RSI14=59.9で中立圏",
+      "SMA20(159.09) > SMA50(158.36) でゴールデンクロス状態（買い要因）",
+      "RSI14=60.6で中立圏",
       "MACDがシグナルを下抜け（売り要因）"
     ],
     "indicators": {
-      "price": 159.7050018310547,
-      "sma20": 159.006298828125,
-      "sma50": 158.31794006347656,
+      "price": 159.77000427246094,
+      "sma20": 159.09184951782225,
+      "sma50": 158.36308013916016,
       "sma200": null,
-      "rsi14": 59.87221699768266,
-      "macd": 0.37291455153913944,
-      "macd_signal": 0.381693374480753,
-      "bb_upper": 160.42285108396925,
-      "bb_mid": 159.006298828125,
-      "bb_lower": 157.58974657228077,
-      "atr14": 0.8327106368388262
+      "rsi14": 60.55257901246814,
+      "macd": 0.3788493224366505,
+      "macd_signal": 0.37928665118909427,
+      "bb_upper": 160.43716332225023,
+      "bb_mid": 159.09184951782225,
+      "bb_lower": 157.74653571339428,
+      "atr14": 0.8053184370584461
     }
   },
   "fundamental": {
@@ -115,33 +115,6 @@
     "display_window_hours": 48,
     "events": [
       {
-        "country": "JPY",
-        "title": "Unemployment Rate",
-        "impact": "Low",
-        "time": "2026-11-30T18:30:00-05:00",
-        "forecast": "2.4%",
-        "previous": "2.4%",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "Capital Spending q/y",
-        "impact": "Low",
-        "time": "2026-11-30T18:50:00-05:00",
-        "forecast": "4.2%",
-        "previous": "1.6%",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "Final Manufacturing PMI",
-        "impact": "Low",
-        "time": "2026-11-30T19:30:00-05:00",
-        "forecast": "53.7",
-        "previous": "53.7",
-        "actual": null
-      },
-      {
         "country": "USD",
         "title": "Final Manufacturing PMI",
         "impact": "Low",
@@ -155,7 +128,7 @@
         "title": "ISM Manufacturing PMI",
         "impact": "Medium",
         "time": "2026-12-01T10:00:00-05:00",
-        "forecast": "55.2",
+        "forecast": "55.0",
         "previous": "55.5",
         "actual": null
       },
@@ -164,7 +137,7 @@
         "title": "JOLTS Job Openings",
         "impact": "Medium",
         "time": "2026-12-01T10:00:00-05:00",
-        "forecast": "7.49M",
+        "forecast": "7.44M",
         "previous": "7.52M",
         "actual": null
       },
@@ -173,7 +146,7 @@
         "title": "Construction Spending m/m",
         "impact": "Low",
         "time": "2026-12-01T10:00:00-05:00",
-        "forecast": "0.8%",
+        "forecast": "0.7%",
         "previous": "-1.9%",
         "actual": null
       },
@@ -191,7 +164,7 @@
         "title": "ISM Manufacturing Prices",
         "impact": "Low",
         "time": "2026-12-01T10:00:00-05:00",
-        "forecast": "71.1",
+        "forecast": "71.4",
         "previous": "75.2",
         "actual": null
       },
@@ -209,7 +182,7 @@
         "title": "Omdia Total Vehicle Sales",
         "impact": "Low",
         "time": "2026-12-01T10:15:00-05:00",
-        "forecast": "15.7M",
+        "forecast": "15.8M",
         "previous": "15.5M",
         "actual": null
       },
@@ -236,7 +209,7 @@
         "title": "Consumer Confidence",
         "impact": "Low",
         "time": "2026-12-02T00:00:00-05:00",
-        "forecast": "34.7",
+        "forecast": "34.6",
         "previous": "35.0",
         "actual": null
       },
@@ -256,6 +229,15 @@
         "time": "2026-12-02T10:30:00-05:00",
         "forecast": "",
         "previous": "1.1M",
+        "actual": null
+      },
+      {
+        "country": "JPY",
+        "title": "10-y Bond Auction",
+        "impact": "Low",
+        "time": "2026-12-02T22:35:00-05:00",
+        "forecast": "",
+        "previous": "2.77|3.2",
         "actual": null
       }
     ]
