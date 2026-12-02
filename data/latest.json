@@ -1,31 +1,32 @@
 {
-  "generated_at_jst": "2026-12-01T17:10:35.710610+09:00",
-  "generated_at_utc": "2026-12-01T08:10:36.193141+00:00",
+  "generated_at_jst": "2026-12-02T15:21:44.152459+09:00",
+  "generated_at_utc": "2026-12-02T06:21:45.045515+00:00",
   "judgment": {
     "signal": "待ち",
-    "overall_score": 0.088,
-    "technical_score": 0.176,
+    "overall_score": 0.279,
+    "technical_score": 0.558,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(159.09) > SMA50(158.36) でゴールデンクロス状態（買い要因）",
-      "RSI14=60.6で中立圏",
-      "MACDがシグナルを下抜け（売り要因）"
+      "SMA20(159.20) > SMA50(158.43) でゴールデンクロス状態（買い要因）",
+      "RSI14=68.6で中立圏",
+      "MACDがシグナルを上抜け（買い要因）",
+      "価格がボリンジャーバンド+2σを上回り過熱感（売り/待ち要因）"
     ],
     "indicators": {
-      "price": 159.77000427246094,
-      "sma20": 159.09184951782225,
-      "sma50": 158.36308013916016,
+      "price": 160.81900024414062,
+      "sma20": 159.20139923095704,
+      "sma50": 158.42699981689452,
       "sma200": null,
-      "rsi14": 60.55257901246814,
-      "macd": 0.3788493224366505,
-      "macd_signal": 0.37928665118909427,
-      "bb_upper": 160.43716332225023,
-      "bb_mid": 159.09184951782225,
-      "bb_lower": 157.74653571339428,
-      "atr14": 0.8053184370584461
+      "rsi14": 68.62207240880969,
+      "macd": 0.4620574768651693,
+      "macd_signal": 0.39379733657506977,
+      "bb_upper": 160.70658831613443,
+      "bb_mid": 159.20139923095704,
+      "bb_lower": 157.69621014577965,
+      "atr14": 0.868859762168602
     }
   },
   "fundamental": {
@@ -116,105 +117,6 @@
     "events": [
       {
         "country": "USD",
-        "title": "Final Manufacturing PMI",
-        "impact": "Low",
-        "time": "2026-12-01T09:45:00-05:00",
-        "forecast": "54.5",
-        "previous": "54.5",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "ISM Manufacturing PMI",
-        "impact": "Medium",
-        "time": "2026-12-01T10:00:00-05:00",
-        "forecast": "55.0",
-        "previous": "55.5",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "JOLTS Job Openings",
-        "impact": "Medium",
-        "time": "2026-12-01T10:00:00-05:00",
-        "forecast": "7.44M",
-        "previous": "7.52M",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Construction Spending m/m",
-        "impact": "Low",
-        "time": "2026-12-01T10:00:00-05:00",
-        "forecast": "0.7%",
-        "previous": "-1.9%",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "FOMC Member Bowman Speaks",
-        "impact": "Low",
-        "time": "2026-12-01T10:00:00-05:00",
-        "forecast": "",
-        "previous": "",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "ISM Manufacturing Prices",
-        "impact": "Low",
-        "time": "2026-12-01T10:00:00-05:00",
-        "forecast": "71.4",
-        "previous": "75.2",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "RCM/TIPP Economic Optimism",
-        "impact": "Low",
-        "time": "2026-12-01T10:10:00-05:00",
-        "forecast": "49.3",
-        "previous": "48.5",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Omdia Total Vehicle Sales",
-        "impact": "Low",
-        "time": "2026-12-01T10:15:00-05:00",
-        "forecast": "15.8M",
-        "previous": "15.5M",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "API Weekly Statistical Bulletin",
-        "impact": "Low",
-        "time": "2026-12-01T16:30:00-05:00",
-        "forecast": "",
-        "previous": "",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "Monetary Base y/y",
-        "impact": "Low",
-        "time": "2026-12-01T18:50:00-05:00",
-        "forecast": "-11.2%",
-        "previous": "-13.6%",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "Consumer Confidence",
-        "impact": "Low",
-        "time": "2026-12-02T00:00:00-05:00",
-        "forecast": "34.6",
-        "previous": "35.0",
-        "actual": null
-      },
-      {
-        "country": "USD",
         "title": "ADP Non-Farm Employment Change",
         "impact": "Low",
         "time": "2026-12-02T08:15:00-05:00",
@@ -227,7 +129,7 @@
         "title": "Crude Oil Inventories",
         "impact": "Low",
         "time": "2026-12-02T10:30:00-05:00",
-        "forecast": "",
+        "forecast": "1.0M",
         "previous": "1.1M",
         "actual": null
       },
@@ -238,6 +140,60 @@
         "time": "2026-12-02T22:35:00-05:00",
         "forecast": "",
         "previous": "2.77|3.2",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Challenger Job Cuts y/y",
+        "impact": "Low",
+        "time": "2026-12-03T05:30:00-05:00",
+        "forecast": "",
+        "previous": "-71.3%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Unemployment Claims",
+        "impact": "Low",
+        "time": "2026-12-03T08:30:00-05:00",
+        "forecast": "192K",
+        "previous": "189K",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Final Services PMI",
+        "impact": "Low",
+        "time": "2026-12-03T09:45:00-05:00",
+        "forecast": "54.7",
+        "previous": "54.7",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "ISM Services PMI",
+        "impact": "Medium",
+        "time": "2026-12-03T10:00:00-05:00",
+        "forecast": "54.6",
+        "previous": "54.5",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Factory Orders m/m",
+        "impact": "Low",
+        "time": "2026-12-03T10:00:00-05:00",
+        "forecast": "0.4%",
+        "previous": "1.8%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Natural Gas Storage",
+        "impact": "Low",
+        "time": "2026-12-03T10:30:00-05:00",
+        "forecast": "-21B",
+        "previous": "-24B",
         "actual": null
       }
     ]
