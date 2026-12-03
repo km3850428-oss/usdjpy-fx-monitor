@@ -1,8 +1,8 @@
 {
-  "signal": "待ち",
-  "overall_score": 0.279,
-  "technical_score": 0.558,
+  "signal": "買い",
+  "overall_score": 0.49,
+  "technical_score": 0.98,
   "fundamental_score": 0.0,
   "override_reason": null,
-  "timestamp": "2026-12-02T15:21:44.152459+09:00"
+  "timestamp": "2026-12-03T17:31:00.321520+09:00"
 }

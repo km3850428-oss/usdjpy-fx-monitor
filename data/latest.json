@@ -1,32 +1,31 @@
 {
-  "generated_at_jst": "2026-12-02T15:21:44.152459+09:00",
-  "generated_at_utc": "2026-12-02T06:21:45.045515+00:00",
+  "generated_at_jst": "2026-12-03T17:31:00.321520+09:00",
+  "generated_at_utc": "2026-12-03T08:31:01.854627+00:00",
   "judgment": {
-    "signal": "待ち",
-    "overall_score": 0.279,
-    "technical_score": 0.558,
+    "signal": "買い",
+    "overall_score": 0.49,
+    "technical_score": 0.98,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(159.20) > SMA50(158.43) でゴールデンクロス状態（買い要因）",
-      "RSI14=68.6で中立圏",
-      "MACDがシグナルを上抜け（買い要因）",
-      "価格がボリンジャーバンド+2σを上回り過熱感（売り/待ち要因）"
+      "SMA20(159.32) > SMA50(158.48) でゴールデンクロス状態（買い要因）",
+      "RSI14=68.8で中立圏",
+      "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 160.81900024414062,
-      "sma20": 159.20139923095704,
-      "sma50": 158.42699981689452,
+      "price": 160.83599853515625,
+      "sma20": 159.31989974975585,
+      "sma50": 158.4762399291992,
       "sma200": null,
-      "rsi14": 68.62207240880969,
-      "macd": 0.4620574768651693,
-      "macd_signal": 0.39379733657506977,
-      "bb_upper": 160.70658831613443,
-      "bb_mid": 159.20139923095704,
-      "bb_lower": 157.69621014577965,
-      "atr14": 0.868859762168602
+      "rsi14": 68.78064231457498,
+      "macd": 0.5265610468539137,
+      "macd_signal": 0.4189425980929365,
+      "bb_upper": 160.9158739059246,
+      "bb_mid": 159.31989974975585,
+      "bb_lower": 157.7239255935871,
+      "atr14": 0.8805611810149346
     }
   },
   "fundamental": {
@@ -117,33 +116,6 @@
     "events": [
       {
         "country": "USD",
-        "title": "ADP Non-Farm Employment Change",
-        "impact": "Low",
-        "time": "2026-12-02T08:15:00-05:00",
-        "forecast": "80K",
-        "previous": "86K",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Crude Oil Inventories",
-        "impact": "Low",
-        "time": "2026-12-02T10:30:00-05:00",
-        "forecast": "1.0M",
-        "previous": "1.1M",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "10-y Bond Auction",
-        "impact": "Low",
-        "time": "2026-12-02T22:35:00-05:00",
-        "forecast": "",
-        "previous": "2.77|3.2",
-        "actual": null
-      },
-      {
-        "country": "USD",
         "title": "Challenger Job Cuts y/y",
         "impact": "Low",
         "time": "2026-12-03T05:30:00-05:00",
@@ -192,8 +164,53 @@
         "title": "Natural Gas Storage",
         "impact": "Low",
         "time": "2026-12-03T10:30:00-05:00",
-        "forecast": "-21B",
+        "forecast": "-22B",
         "previous": "-24B",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Average Hourly Earnings m/m",
+        "impact": "High",
+        "time": "2026-12-04T08:30:00-05:00",
+        "forecast": "0.3%",
+        "previous": "0.4%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Non-Farm Employment Change",
+        "impact": "High",
+        "time": "2026-12-04T08:30:00-05:00",
+        "forecast": "92K",
+        "previous": "165K",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Unemployment Rate",
+        "impact": "High",
+        "time": "2026-12-04T08:30:00-05:00",
+        "forecast": "4.1%",
+        "previous": "4.1%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Prelim UoM Consumer Sentiment",
+        "impact": "Medium",
+        "time": "2026-12-04T10:00:00-05:00",
+        "forecast": "53.4",
+        "previous": "51.0",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Prelim UoM Inflation Expectations",
+        "impact": "Medium",
+        "time": "2026-12-04T10:00:00-05:00",
+        "forecast": "",
+        "previous": "4.3%",
         "actual": null
       }
     ]
