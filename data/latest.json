@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2026-12-04T15:55:34.457709+09:00",
-  "generated_at_utc": "2026-12-04T06:55:35.562044+00:00",
+  "generated_at_jst": "2026-12-05T00:33:44.379889+09:00",
+  "generated_at_utc": "2026-12-04T15:33:45.659732+00:00",
   "judgment": {
     "signal": "買い",
-    "overall_score": 0.483,
-    "technical_score": 0.965,
+    "overall_score": 0.462,
+    "technical_score": 0.924,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(159.47) > SMA50(158.51) でゴールデンクロス状態（買い要因）",
-      "RSI14=67.9で中立圏",
+      "SMA20(159.46) > SMA50(158.51) でゴールデンクロス状態（買い要因）",
+      "RSI14=65.5で中立圏",
       "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 160.83299255371094,
-      "sma20": 159.47374954223633,
-      "sma50": 158.51151977539064,
+      "price": 160.53399658203125,
+      "sma20": 159.45879974365235,
+      "sma50": 158.50553985595704,
       "sma200": null,
-      "rsi14": 67.91389658651421,
-      "macd": 0.5617914932338124,
-      "macd_signal": 0.444220819656042,
-      "bb_upper": 160.9159621850526,
-      "bb_mid": 159.47374954223633,
-      "bb_lower": 158.03153689942008,
-      "atr14": 0.8830250552247414
+      "rsi14": 65.4545711046973,
+      "macd": 0.537939962729439,
+      "macd_signal": 0.4394505135551673,
+      "bb_upper": 160.84686955080926,
+      "bb_mid": 159.45879974365235,
+      "bb_lower": 158.07072993649544,
+      "atr14": 0.9005247064524199
     }
   },
   "fundamental": {
@@ -113,52 +113,6 @@
   "calendar": {
     "caution_window_hours": 3,
     "display_window_hours": 48,
-    "events": [
-      {
-        "country": "USD",
-        "title": "Average Hourly Earnings m/m",
-        "impact": "High",
-        "time": "2026-12-04T08:30:00-05:00",
-        "forecast": "0.3%",
-        "previous": "0.4%",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Non-Farm Employment Change",
-        "impact": "High",
-        "time": "2026-12-04T08:30:00-05:00",
-        "forecast": "92K",
-        "previous": "165K",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Unemployment Rate",
-        "impact": "High",
-        "time": "2026-12-04T08:30:00-05:00",
-        "forecast": "4.1%",
-        "previous": "4.1%",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Prelim UoM Consumer Sentiment",
-        "impact": "Medium",
-        "time": "2026-12-04T10:00:00-05:00",
-        "forecast": "53.4",
-        "previous": "51.0",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Prelim UoM Inflation Expectations",
-        "impact": "Medium",
-        "time": "2026-12-04T10:00:00-05:00",
-        "forecast": "",
-        "previous": "4.3%",
-        "actual": null
-      }
-    ]
+    "events": []
   }
 }
