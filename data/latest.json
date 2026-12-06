@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-06T20:12:05.644778+09:00",
-  "generated_at_utc": "2026-12-06T11:12:07.334827+00:00",
+  "generated_at_jst": "2026-12-07T04:41:49.310337+09:00",
+  "generated_at_utc": "2026-12-06T19:41:50.361449+00:00",
   "judgment": {
     "signal": "買い",
     "overall_score": 0.488,
@@ -211,6 +211,60 @@
         "time": "2026-12-08T06:00:00-05:00",
         "forecast": "98.3",
         "previous": "97.8",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "ADP Weekly Employment Change",
+        "impact": "Low",
+        "time": "2026-12-08T08:15:00-05:00",
+        "forecast": "",
+        "previous": "",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "ADP Weekly Employment Change",
+        "impact": "Low",
+        "time": "2026-12-08T08:16:00-05:00",
+        "forecast": "",
+        "previous": "21.0K",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Revised Nonfarm Productivity q/q",
+        "impact": "Low",
+        "time": "2026-12-08T08:30:00-05:00",
+        "forecast": "4.3%",
+        "previous": "3.6%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Revised Unit Labor Costs q/q",
+        "impact": "Low",
+        "time": "2026-12-08T08:30:00-05:00",
+        "forecast": "-1.4%",
+        "previous": "-0.7%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Trade Balance",
+        "impact": "Low",
+        "time": "2026-12-08T08:30:00-05:00",
+        "forecast": "-119.4B",
+        "previous": "-105.0B",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "10-y Bond Auction",
+        "impact": "Low",
+        "time": "2026-12-08T13:01:00-05:00",
+        "forecast": "",
+        "previous": "5.02|2.5",
         "actual": null
       }
     ]
