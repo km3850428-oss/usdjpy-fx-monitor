@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2026-12-07T10:37:46.011246+09:00",
-  "generated_at_utc": "2026-12-07T01:37:47.236859+00:00",
+  "generated_at_jst": "2026-12-07T19:46:31.858754+09:00",
+  "generated_at_utc": "2026-12-07T10:46:33.212898+00:00",
   "judgment": {
     "signal": "買い",
-    "overall_score": 0.488,
-    "technical_score": 0.975,
+    "overall_score": 0.425,
+    "technical_score": 0.85,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(159.61) > SMA50(158.58) でゴールデンクロス状態（買い要因）",
-      "RSI14=68.5で中立圏",
+      "SMA20(159.58) > SMA50(158.57) でゴールデンクロス状態（買い要因）",
+      "RSI14=61.0で中立圏",
       "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 160.93099975585938,
-      "sma20": 159.61079940795898,
-      "sma50": 158.582919921875,
+      "price": 160.37399291992188,
+      "sma20": 159.58294906616212,
+      "sma50": 158.57177978515625,
       "sma200": null,
-      "rsi14": 68.52468730896922,
-      "macd": 0.613199924837005,
-      "macd_signal": 0.47929821397824224,
-      "bb_upper": 161.09892835679057,
-      "bb_mid": 159.61079940795898,
-      "bb_lower": 158.1226704591274,
-      "atr14": 0.8507598672293979
+      "rsi14": 60.99528188153261,
+      "macd": 0.568766331087005,
+      "macd_signal": 0.4704114952282422,
+      "bb_upper": 160.98543028450018,
+      "bb_mid": 159.58294906616212,
+      "bb_lower": 158.18046784782405,
+      "atr14": 0.8752600328962507
     }
   },
   "fundamental": {
@@ -114,15 +114,6 @@
     "caution_window_hours": 3,
     "display_window_hours": 48,
     "events": [
-      {
-        "country": "JPY",
-        "title": "Leading Indicators",
-        "impact": "Low",
-        "time": "2026-12-07T00:00:00-05:00",
-        "forecast": "117.0%",
-        "previous": "116.4%",
-        "actual": null
-      },
       {
         "country": "USD",
         "title": "Consumer Credit m/m",
@@ -283,6 +274,15 @@
         "time": "2026-12-08T18:50:00-05:00",
         "forecast": "1.7%",
         "previous": "1.7%",
+        "actual": null
+      },
+      {
+        "country": "JPY",
+        "title": "Prelim Machine Tool Orders y/y",
+        "impact": "Low",
+        "time": "2026-12-09T01:00:00-05:00",
+        "forecast": "",
+        "previous": "42.5%",
         "actual": null
       }
     ]
