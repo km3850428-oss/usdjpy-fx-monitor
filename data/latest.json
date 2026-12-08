@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2026-12-07T19:46:31.858754+09:00",
-  "generated_at_utc": "2026-12-07T10:46:33.212898+00:00",
+  "generated_at_jst": "2026-12-08T09:12:25.277642+09:00",
+  "generated_at_utc": "2026-12-08T00:12:27.879792+00:00",
   "judgment": {
     "signal": "買い",
-    "overall_score": 0.425,
-    "technical_score": 0.85,
+    "overall_score": 0.409,
+    "technical_score": 0.817,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(159.58) > SMA50(158.57) でゴールデンクロス状態（買い要因）",
-      "RSI14=61.0で中立圏",
+      "SMA20(159.71) > SMA50(158.64) でゴールデンクロス状態（買い要因）",
+      "RSI14=59.0で中立圏",
       "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 160.37399291992188,
-      "sma20": 159.58294906616212,
-      "sma50": 158.57177978515625,
+      "price": 160.24400329589844,
+      "sma20": 159.71429977416992,
+      "sma50": 158.63676025390626,
       "sma200": null,
-      "rsi14": 60.99528188153261,
-      "macd": 0.568766331087005,
-      "macd_signal": 0.4704114952282422,
-      "bb_upper": 160.98543028450018,
-      "bb_mid": 159.58294906616212,
-      "bb_lower": 158.18046784782405,
-      "atr14": 0.8752600328962507
+      "rsi14": 59.03707588300563,
+      "macd": 0.5735609067585585,
+      "macd_signal": 0.49571299100474664,
+      "bb_upper": 160.9782251236254,
+      "bb_mid": 159.71429977416992,
+      "bb_lower": 158.45037442471443,
+      "atr14": 0.8578502542839627
     }
   },
   "fundamental": {
@@ -115,69 +115,6 @@
     "display_window_hours": 48,
     "events": [
       {
-        "country": "USD",
-        "title": "Consumer Credit m/m",
-        "impact": "Low",
-        "time": "2026-12-07T15:00:00-05:00",
-        "forecast": "14.2B",
-        "previous": "27.8B",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "Average Cash Earnings y/y",
-        "impact": "Low",
-        "time": "2026-12-07T18:30:00-05:00",
-        "forecast": "3.8%",
-        "previous": "4.6%",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "Household Spending y/y",
-        "impact": "Low",
-        "time": "2026-12-07T18:30:00-05:00",
-        "forecast": "-2.3%",
-        "previous": "-6.8%",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "Bank Lending y/y",
-        "impact": "Low",
-        "time": "2026-12-07T18:50:00-05:00",
-        "forecast": "5.2%",
-        "previous": "5.2%",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "Current Account",
-        "impact": "Low",
-        "time": "2026-12-07T18:50:00-05:00",
-        "forecast": "2.31T",
-        "previous": "1.82T",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "Final GDP Price Index y/y",
-        "impact": "Low",
-        "time": "2026-12-07T18:50:00-05:00",
-        "forecast": "2.4%",
-        "previous": "2.4%",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "Final GDP q/q",
-        "impact": "Low",
-        "time": "2026-12-07T18:50:00-05:00",
-        "forecast": "0.0%",
-        "previous": "0.0%",
-        "actual": null
-      },
-      {
         "country": "JPY",
         "title": "30-y Bond Auction",
         "impact": "Low",
@@ -191,7 +128,7 @@
         "title": "Economy Watchers Sentiment",
         "impact": "Low",
         "time": "2026-12-08T00:00:00-05:00",
-        "forecast": "45.8",
+        "forecast": "45.7",
         "previous": "46.1",
         "actual": null
       },
@@ -200,7 +137,7 @@
         "title": "NFIB Small Business Index",
         "impact": "Low",
         "time": "2026-12-08T06:00:00-05:00",
-        "forecast": "98.3",
+        "forecast": "98.0",
         "previous": "97.8",
         "actual": null
       },
@@ -227,7 +164,7 @@
         "title": "Revised Nonfarm Productivity q/q",
         "impact": "Low",
         "time": "2026-12-08T08:30:00-05:00",
-        "forecast": "4.3%",
+        "forecast": "4.5%",
         "previous": "3.6%",
         "actual": null
       },
@@ -245,7 +182,7 @@
         "title": "Trade Balance",
         "impact": "Low",
         "time": "2026-12-08T08:30:00-05:00",
-        "forecast": "-119.4B",
+        "forecast": "-119.3B",
         "previous": "-105.0B",
         "actual": null
       },
@@ -283,6 +220,87 @@
         "time": "2026-12-09T01:00:00-05:00",
         "forecast": "",
         "previous": "42.5%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Existing Home Sales",
+        "impact": "Low",
+        "time": "2026-12-09T10:00:00-05:00",
+        "forecast": "3.65B",
+        "previous": "3.75M",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Final Wholesale Inventories m/m",
+        "impact": "Low",
+        "time": "2026-12-09T10:00:00-05:00",
+        "forecast": "0.8%",
+        "previous": "0.9%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Crude Oil Inventories",
+        "impact": "Low",
+        "time": "2026-12-09T10:30:00-05:00",
+        "forecast": "",
+        "previous": "3.3M",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Federal Funds Rate",
+        "impact": "High",
+        "time": "2026-12-09T14:00:00-05:00",
+        "forecast": "4.25%",
+        "previous": "4.00%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "FOMC Economic Projections",
+        "impact": "High",
+        "time": "2026-12-09T14:00:00-05:00",
+        "forecast": "",
+        "previous": "",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "FOMC Statement",
+        "impact": "High",
+        "time": "2026-12-09T14:00:00-05:00",
+        "forecast": "",
+        "previous": "",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "FOMC Press Conference",
+        "impact": "High",
+        "time": "2026-12-09T14:30:00-05:00",
+        "forecast": "",
+        "previous": "",
+        "actual": null
+      },
+      {
+        "country": "JPY",
+        "title": "BSI Manufacturing Index",
+        "impact": "Low",
+        "time": "2026-12-09T18:50:00-05:00",
+        "forecast": "8.2",
+        "previous": "7.6",
+        "actual": null
+      },
+      {
+        "country": "JPY",
+        "title": "PPI y/y",
+        "impact": "Low",
+        "time": "2026-12-09T18:50:00-05:00",
+        "forecast": "7.1%",
+        "previous": "7.1%",
         "actual": null
       }
     ]
