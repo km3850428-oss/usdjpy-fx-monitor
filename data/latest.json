@@ -1,32 +1,31 @@
 {
-  "generated_at_jst": "2026-12-09T16:22:26.592918+09:00",
-  "generated_at_utc": "2026-12-09T07:22:28.008303+00:00",
+  "generated_at_jst": "2026-12-10T07:57:08.965917+09:00",
+  "generated_at_utc": "2026-12-09T22:57:10.595594+00:00",
   "judgment": {
-    "signal": "待ち",
-    "overall_score": 0.27,
-    "technical_score": 0.541,
+    "signal": "買い",
+    "overall_score": 0.462,
+    "technical_score": 0.924,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(159.85) > SMA50(158.72) でゴールデンクロス状態（買い要因）",
-      "RSI14=67.3で中立圏",
-      "MACDがシグナルを上抜け（買い要因）",
-      "価格がボリンジャーバンド+2σを上回り過熱感（売り/待ち要因）"
+      "SMA20(159.83) > SMA50(158.71) でゴールデンクロス状態（買い要因）",
+      "RSI14=65.4で中立圏",
+      "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 161.3000030517578,
-      "sma20": 159.84844970703125,
-      "sma50": 158.7164401245117,
+      "price": 161.01300048828125,
+      "sma20": 159.83409957885743,
+      "sma50": 158.71070007324218,
       "sma200": null,
-      "rsi14": 67.27270737924306,
-      "macd": 0.6375704546690883,
-      "macd_signal": 0.5252151711581512,
-      "bb_upper": 161.2114940344155,
-      "bb_mid": 159.84844970703125,
-      "bb_lower": 158.485405379647,
-      "atr14": 0.8760964843596721
+      "rsi14": 65.43648166320816,
+      "macd": 0.61467566328065,
+      "macd_signal": 0.5206362128804635,
+      "bb_upper": 161.137538723535,
+      "bb_mid": 159.83409957885743,
+      "bb_lower": 158.53066043417988,
+      "atr14": 0.8541674246498506
     }
   },
   "fundamental": {
@@ -116,69 +115,6 @@
     "display_window_hours": 48,
     "events": [
       {
-        "country": "USD",
-        "title": "Existing Home Sales",
-        "impact": "Low",
-        "time": "2026-12-09T10:00:00-05:00",
-        "forecast": "3.65B",
-        "previous": "3.75M",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Final Wholesale Inventories m/m",
-        "impact": "Low",
-        "time": "2026-12-09T10:00:00-05:00",
-        "forecast": "0.8%",
-        "previous": "0.9%",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Crude Oil Inventories",
-        "impact": "Low",
-        "time": "2026-12-09T10:30:00-05:00",
-        "forecast": "1.5M",
-        "previous": "3.3M",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Federal Funds Rate",
-        "impact": "High",
-        "time": "2026-12-09T14:00:00-05:00",
-        "forecast": "4.25%",
-        "previous": "4.00%",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "FOMC Economic Projections",
-        "impact": "High",
-        "time": "2026-12-09T14:00:00-05:00",
-        "forecast": "",
-        "previous": "",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "FOMC Statement",
-        "impact": "High",
-        "time": "2026-12-09T14:00:00-05:00",
-        "forecast": "",
-        "previous": "",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "FOMC Press Conference",
-        "impact": "High",
-        "time": "2026-12-09T14:30:00-05:00",
-        "forecast": "",
-        "previous": "",
-        "actual": null
-      },
-      {
         "country": "JPY",
         "title": "BSI Manufacturing Index",
         "impact": "Low",
@@ -266,6 +202,42 @@
         "time": "2026-12-10T14:00:00-05:00",
         "forecast": "-264.7B",
         "previous": "-404.1B",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "FOMC Member Barkin Speaks",
+        "impact": "Low",
+        "time": "2026-12-11T09:40:00-05:00",
+        "forecast": "",
+        "previous": "",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "FOMC Member Goolsbee Speaks",
+        "impact": "Low",
+        "time": "2026-12-11T09:40:00-05:00",
+        "forecast": "",
+        "previous": "",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "FOMC Member Waller Speaks",
+        "impact": "Medium",
+        "time": "2026-12-11T14:00:00-05:00",
+        "forecast": "",
+        "previous": "",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "FOMC Member Cook Speaks",
+        "impact": "Low",
+        "time": "2026-12-11T14:15:00-05:00",
+        "forecast": "",
+        "previous": "",
         "actual": null
       }
     ]
