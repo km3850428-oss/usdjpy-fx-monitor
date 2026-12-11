@@ -2,15 +2,6 @@
   "next_id": 34,
   "open": [
     {
-      "id": 29,
-      "direction": "買い",
-      "entry_price": 158.408,
-      "stop_loss": 156.919,
-      "take_profit": 161.387,
-      "atr_at_entry": 0.993,
-      "opened_at": "2026-11-04T20:56:28.532150+09:00"
-    },
-    {
       "id": 30,
       "direction": "買い",
       "entry_price": 159.799,
@@ -411,6 +402,19 @@
       "exit_price": 161.12,
       "exit_reason": "利確（目標値到達）",
       "pnl_pips": 283.4
+    },
+    {
+      "id": 29,
+      "direction": "買い",
+      "entry_price": 158.408,
+      "stop_loss": 156.919,
+      "take_profit": 161.387,
+      "atr_at_entry": 0.993,
+      "opened_at": "2026-11-04T20:56:28.532150+09:00",
+      "closed_at": "2026-12-11T14:00:02.561636+09:00",
+      "exit_price": 161.387,
+      "exit_reason": "利確（目標値到達）",
+      "pnl_pips": 297.9
     }
   ]
 }
