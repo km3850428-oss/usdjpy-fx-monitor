@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-13T12:35:24.749542+09:00",
-  "generated_at_utc": "2026-12-13T03:35:26.376009+00:00",
+  "generated_at_jst": "2026-12-14T03:40:50.307230+09:00",
+  "generated_at_utc": "2026-12-13T18:40:51.286760+00:00",
   "judgment": {
     "signal": "待ち",
     "overall_score": 0.283,
@@ -114,6 +114,106 @@
   "calendar": {
     "caution_window_hours": 3,
     "display_window_hours": 48,
-    "events": []
+    "events": [
+      {
+        "country": "JPY",
+        "title": "Tankan Manufacturing Index",
+        "impact": "Low",
+        "time": "2026-12-13T18:50:00-05:00",
+        "forecast": "26",
+        "previous": "24",
+        "actual": null
+      },
+      {
+        "country": "JPY",
+        "title": "Tankan Non-Manufacturing Index",
+        "impact": "Low",
+        "time": "2026-12-13T18:50:00-05:00",
+        "forecast": "35",
+        "previous": "35",
+        "actual": null
+      },
+      {
+        "country": "JPY",
+        "title": "Revised Industrial Production m/m",
+        "impact": "Low",
+        "time": "2026-12-13T23:30:00-05:00",
+        "forecast": "-1.6%",
+        "previous": "-1.6%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "FOMC Member Musalem Speaks",
+        "impact": "Low",
+        "time": "2026-12-14T08:30:00-05:00",
+        "forecast": "",
+        "previous": "",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "FOMC Member Bowman Speaks",
+        "impact": "Low",
+        "time": "2026-12-15T07:00:00-05:00",
+        "forecast": "",
+        "previous": "",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "ADP Weekly Employment Change",
+        "impact": "Low",
+        "time": "2026-12-15T08:15:00-05:00",
+        "forecast": "",
+        "previous": "9.0K",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Core PPI m/m",
+        "impact": "High",
+        "time": "2026-12-15T08:30:00-05:00",
+        "forecast": "0.2%",
+        "previous": "0.3%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "PPI m/m",
+        "impact": "High",
+        "time": "2026-12-15T08:30:00-05:00",
+        "forecast": "-0.2%",
+        "previous": "0.3%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Empire State Manufacturing Index",
+        "impact": "Low",
+        "time": "2026-12-15T08:30:00-05:00",
+        "forecast": "10.3",
+        "previous": "7.8",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "FOMC Member Bowman Speaks",
+        "impact": "Low",
+        "time": "2026-12-15T10:00:00-05:00",
+        "forecast": "",
+        "previous": "",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "FOMC Member Williams Speaks",
+        "impact": "Low",
+        "time": "2026-12-15T13:15:00-05:00",
+        "forecast": "",
+        "previous": "",
+        "actual": null
+      }
+    ]
   }
 }
