@@ -1,32 +1,31 @@
 {
-  "generated_at_jst": "2026-12-14T03:40:50.307230+09:00",
-  "generated_at_utc": "2026-12-13T18:40:51.286760+00:00",
+  "generated_at_jst": "2026-12-14T17:24:26.654415+09:00",
+  "generated_at_utc": "2026-12-14T08:24:27.563612+00:00",
   "judgment": {
     "signal": "待ち",
-    "overall_score": 0.283,
-    "technical_score": 0.567,
+    "overall_score": 0.167,
+    "technical_score": 0.333,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(159.97) > SMA50(158.85) でゴールデンクロス状態（買い要因）",
-      "RSI14=69.3で中立圏",
-      "MACDがシグナルを上抜け（買い要因）",
-      "価格がボリンジャーバンド+2σを上回り過熱感（売り/待ち要因）"
+      "SMA20(160.07) > SMA50(158.93) でゴールデンクロス状態（買い要因）",
+      "RSI14=70.2で買われすぎ水準（売り/待ち要因）",
+      "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 161.55999755859375,
-      "sma20": 159.9723991394043,
-      "sma50": 158.84849975585936,
+      "price": 161.6929931640625,
+      "sma20": 160.06804885864258,
+      "sma50": 158.92767974853516,
       "sma200": null,
-      "rsi14": 69.32577429980721,
-      "macd": 0.6781988339872385,
-      "macd_signal": 0.5657873924521484,
-      "bb_upper": 161.53928408777784,
-      "bb_mid": 159.9723991394043,
-      "bb_lower": 158.40551419103076,
-      "atr14": 0.8714254930575825
+      "rsi14": 70.18888293897756,
+      "macd": 0.7238172755597247,
+      "macd_signal": 0.5974026700729926,
+      "bb_upper": 161.80933142407073,
+      "bb_mid": 160.06804885864258,
+      "bb_lower": 158.32676629321443,
+      "atr14": 0.8371769855864195
     }
   },
   "fundamental": {
@@ -116,33 +115,6 @@
     "display_window_hours": 48,
     "events": [
       {
-        "country": "JPY",
-        "title": "Tankan Manufacturing Index",
-        "impact": "Low",
-        "time": "2026-12-13T18:50:00-05:00",
-        "forecast": "26",
-        "previous": "24",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "Tankan Non-Manufacturing Index",
-        "impact": "Low",
-        "time": "2026-12-13T18:50:00-05:00",
-        "forecast": "35",
-        "previous": "35",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "Revised Industrial Production m/m",
-        "impact": "Low",
-        "time": "2026-12-13T23:30:00-05:00",
-        "forecast": "-1.6%",
-        "previous": "-1.6%",
-        "actual": null
-      },
-      {
         "country": "USD",
         "title": "FOMC Member Musalem Speaks",
         "impact": "Low",
@@ -212,6 +184,60 @@
         "time": "2026-12-15T13:15:00-05:00",
         "forecast": "",
         "previous": "",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "TIC Long-Term Purchases",
+        "impact": "Low",
+        "time": "2026-12-15T16:00:00-05:00",
+        "forecast": "",
+        "previous": "155.3B",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "API Weekly Statistical Bulletin",
+        "impact": "Low",
+        "time": "2026-12-15T16:30:00-05:00",
+        "forecast": "",
+        "previous": "",
+        "actual": null
+      },
+      {
+        "country": "JPY",
+        "title": "Core Machinery Orders m/m",
+        "impact": "Low",
+        "time": "2026-12-15T18:50:00-05:00",
+        "forecast": "1.6%",
+        "previous": "-0.3%",
+        "actual": null
+      },
+      {
+        "country": "JPY",
+        "title": "Trade Balance",
+        "impact": "Low",
+        "time": "2026-12-15T18:50:00-05:00",
+        "forecast": "-0.81T",
+        "previous": "-0.77T",
+        "actual": null
+      },
+      {
+        "country": "JPY",
+        "title": "Flash Manufacturing PMI",
+        "impact": "Low",
+        "time": "2026-12-15T19:30:00-05:00",
+        "forecast": "53.5",
+        "previous": "53.7",
+        "actual": null
+      },
+      {
+        "country": "JPY",
+        "title": "Tertiary Industry Activity m/m",
+        "impact": "Low",
+        "time": "2026-12-15T23:30:00-05:00",
+        "forecast": "0.7%",
+        "previous": "-0.5%",
         "actual": null
       }
     ]
