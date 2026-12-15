@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2026-12-14T17:24:26.654415+09:00",
-  "generated_at_utc": "2026-12-14T08:24:27.563612+00:00",
+  "generated_at_jst": "2026-12-15T14:55:40.643942+09:00",
+  "generated_at_utc": "2026-12-15T05:55:42.926791+00:00",
   "judgment": {
-    "signal": "待ち",
-    "overall_score": 0.167,
-    "technical_score": 0.333,
+    "signal": "買い",
+    "overall_score": 0.499,
+    "technical_score": 0.998,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(160.07) > SMA50(158.93) でゴールデンクロス状態（買い要因）",
-      "RSI14=70.2で買われすぎ水準（売り/待ち要因）",
+      "SMA20(160.17) > SMA50(159.00) でゴールデンクロス状態（買い要因）",
+      "RSI14=69.9で中立圏",
       "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 161.6929931640625,
-      "sma20": 160.06804885864258,
-      "sma50": 158.92767974853516,
+      "price": 161.8070068359375,
+      "sma20": 160.16809997558593,
+      "sma50": 158.99890014648437,
       "sma200": null,
-      "rsi14": 70.18888293897756,
-      "macd": 0.7238172755597247,
-      "macd_signal": 0.5974026700729926,
-      "bb_upper": 161.80933142407073,
-      "bb_mid": 160.06804885864258,
-      "bb_lower": 158.32676629321443,
-      "atr14": 0.8371769855864195
+      "rsi14": 69.85243369127156,
+      "macd": 0.742969064285603,
+      "macd_signal": 0.6229040031355979,
+      "bb_upper": 162.00854579866976,
+      "bb_mid": 160.16809997558593,
+      "bb_lower": 158.3276541525021,
+      "atr14": 0.8330620768632904
     }
   },
   "fundamental": {
@@ -116,15 +116,6 @@
     "events": [
       {
         "country": "USD",
-        "title": "FOMC Member Musalem Speaks",
-        "impact": "Low",
-        "time": "2026-12-14T08:30:00-05:00",
-        "forecast": "",
-        "previous": "",
-        "actual": null
-      },
-      {
-        "country": "USD",
         "title": "FOMC Member Bowman Speaks",
         "impact": "Low",
         "time": "2026-12-15T07:00:00-05:00",
@@ -155,7 +146,7 @@
         "title": "PPI m/m",
         "impact": "High",
         "time": "2026-12-15T08:30:00-05:00",
-        "forecast": "-0.2%",
+        "forecast": "-0.1%",
         "previous": "0.3%",
         "actual": null
       },
@@ -164,7 +155,7 @@
         "title": "Empire State Manufacturing Index",
         "impact": "Low",
         "time": "2026-12-15T08:30:00-05:00",
-        "forecast": "10.3",
+        "forecast": "10.4",
         "previous": "7.8",
         "actual": null
       },
@@ -191,7 +182,7 @@
         "title": "TIC Long-Term Purchases",
         "impact": "Low",
         "time": "2026-12-15T16:00:00-05:00",
-        "forecast": "",
+        "forecast": "164.2B",
         "previous": "155.3B",
         "actual": null
       },
@@ -218,7 +209,7 @@
         "title": "Trade Balance",
         "impact": "Low",
         "time": "2026-12-15T18:50:00-05:00",
-        "forecast": "-0.81T",
+        "forecast": "-0.78T",
         "previous": "-0.77T",
         "actual": null
       },
@@ -238,6 +229,96 @@
         "time": "2026-12-15T23:30:00-05:00",
         "forecast": "0.7%",
         "previous": "-0.5%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Core Retail Sales m/m",
+        "impact": "High",
+        "time": "2026-12-16T08:30:00-05:00",
+        "forecast": "-0.1%",
+        "previous": "0.6%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Retail Sales m/m",
+        "impact": "High",
+        "time": "2026-12-16T08:30:00-05:00",
+        "forecast": "0.0%",
+        "previous": "0.2%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "FOMC Member Bowman Speaks",
+        "impact": "Low",
+        "time": "2026-12-16T09:00:00-05:00",
+        "forecast": "",
+        "previous": "",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Capacity Utilization Rate",
+        "impact": "Low",
+        "time": "2026-12-16T09:15:00-05:00",
+        "forecast": "76.7%",
+        "previous": "76.4%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Industrial Production m/m",
+        "impact": "Low",
+        "time": "2026-12-16T09:15:00-05:00",
+        "forecast": "0.1%",
+        "previous": "-0.4%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Flash Manufacturing PMI",
+        "impact": "Low",
+        "time": "2026-12-16T09:45:00-05:00",
+        "forecast": "54.0",
+        "previous": "54.5",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Flash Services PMI",
+        "impact": "Low",
+        "time": "2026-12-16T09:45:00-05:00",
+        "forecast": "54.4",
+        "previous": "54.7",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Business Inventories m/m",
+        "impact": "Low",
+        "time": "2026-12-16T10:00:00-05:00",
+        "forecast": "0.7%",
+        "previous": "0.5%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "NAHB Housing Market Index",
+        "impact": "Low",
+        "time": "2026-12-16T10:00:00-05:00",
+        "forecast": "26",
+        "previous": "25",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Crude Oil Inventories",
+        "impact": "Low",
+        "time": "2026-12-16T10:30:00-05:00",
+        "forecast": "",
+        "previous": "2.4M",
         "actual": null
       }
     ]
