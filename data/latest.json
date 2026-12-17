@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2026-12-17T17:09:29.051634+09:00",
-  "generated_at_utc": "2026-12-17T08:09:30.134281+00:00",
+  "generated_at_jst": "2026-12-18T00:30:23.218094+09:00",
+  "generated_at_utc": "2026-12-17T15:30:25.707107+00:00",
   "judgment": {
-    "signal": "待ち",
-    "overall_score": 0.167,
-    "technical_score": 0.333,
+    "signal": "買い",
+    "overall_score": 0.461,
+    "technical_score": 0.923,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(160.42) > SMA50(159.15) でゴールデンクロス状態（買い要因）",
-      "RSI14=72.2で買われすぎ水準（売り/待ち要因）",
+      "SMA20(160.39) > SMA50(159.14) でゴールデンクロス状態（買い要因）",
+      "RSI14=65.4で中立圏",
       "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 162.14999389648438,
-      "sma20": 160.41874923706055,
-      "sma50": 159.1497396850586,
+      "price": 161.51300048828125,
+      "sma20": 160.38689956665038,
+      "sma50": 159.13699981689453,
       "sma200": null,
-      "rsi14": 72.17407989193104,
-      "macd": 0.8018117057805796,
-      "macd_signal": 0.6806680892064166,
-      "bb_upper": 162.48068554883233,
-      "bb_mid": 160.41874923706055,
-      "bb_lower": 158.35681292528878,
-      "atr14": 0.7914318586044945
+      "rsi14": 65.36630531694864,
+      "macd": 0.7509974168070812,
+      "macd_signal": 0.670505231411717,
+      "bb_upper": 162.35372447954794,
+      "bb_mid": 160.38689956665038,
+      "bb_lower": 158.42007465375283,
+      "atr14": 0.8452180001363024
     }
   },
   "fundamental": {
@@ -114,69 +114,6 @@
     "caution_window_hours": 3,
     "display_window_hours": 48,
     "events": [
-      {
-        "country": "USD",
-        "title": "Philly Fed Manufacturing Index",
-        "impact": "Medium",
-        "time": "2026-12-17T08:30:00-05:00",
-        "forecast": "12.3",
-        "previous": "6.3",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Building Permits",
-        "impact": "Low",
-        "time": "2026-12-17T08:30:00-05:00",
-        "forecast": "1.31M",
-        "previous": "1.30M",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Housing Starts",
-        "impact": "Low",
-        "time": "2026-12-17T08:30:00-05:00",
-        "forecast": "1.26M",
-        "previous": "1.31M",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Import Prices m/m",
-        "impact": "Low",
-        "time": "2026-12-17T08:30:00-05:00",
-        "forecast": "-0.4%",
-        "previous": "1.1%",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Unemployment Claims",
-        "impact": "Low",
-        "time": "2026-12-17T08:30:00-05:00",
-        "forecast": "195K",
-        "previous": "193K",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Pending Home Sales m/m",
-        "impact": "Low",
-        "time": "2026-12-17T10:00:00-05:00",
-        "forecast": "0.2%",
-        "previous": "-4.7%",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Natural Gas Storage",
-        "impact": "Low",
-        "time": "2026-12-17T10:30:00-05:00",
-        "forecast": "-43B",
-        "previous": "-23B",
-        "actual": null
-      },
       {
         "country": "JPY",
         "title": "National Core CPI y/y",
