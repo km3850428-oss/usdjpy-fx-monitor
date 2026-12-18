@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2026-12-18T05:10:32.785366+09:00",
-  "generated_at_utc": "2026-12-17T20:10:34.058534+00:00",
+  "generated_at_jst": "2026-12-18T09:03:48.263176+09:00",
+  "generated_at_utc": "2026-12-18T00:03:49.594673+00:00",
   "judgment": {
     "signal": "買い",
-    "overall_score": 0.461,
-    "technical_score": 0.922,
+    "overall_score": 0.44,
+    "technical_score": 0.879,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(160.39) > SMA50(159.14) でゴールデンクロス状態（買い要因）",
-      "RSI14=65.3で中立圏",
+      "SMA20(160.51) > SMA50(159.22) でゴールデンクロス状態（買い要因）",
+      "RSI14=62.8で中立圏",
       "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 161.50999450683594,
-      "sma20": 160.38674926757812,
-      "sma50": 159.13693969726563,
+      "price": 161.5189971923828,
+      "sma20": 160.50904922485353,
+      "sma50": 159.21873962402344,
       "sma200": null,
-      "rsi14": 65.32195737970969,
-      "macd": 0.7507576234154385,
-      "macd_signal": 0.6704572727333884,
-      "bb_upper": 162.3532122765923,
-      "bb_mid": 160.38674926757812,
-      "bb_lower": 158.42028625856395,
-      "atr14": 0.8452180001363024
+      "rsi14": 62.75201328493698,
+      "macd": 0.7721463501696633,
+      "macd_signal": 0.6988782951151996,
+      "bb_upper": 162.59737072362267,
+      "bb_mid": 160.50904922485353,
+      "bb_lower": 158.42072772608438,
+      "atr14": 0.8287713299398419
     }
   },
   "fundamental": {
@@ -114,15 +114,6 @@
     "caution_window_hours": 3,
     "display_window_hours": 48,
     "events": [
-      {
-        "country": "JPY",
-        "title": "National Core CPI y/y",
-        "impact": "Low",
-        "time": "2026-12-17T18:30:00-05:00",
-        "forecast": "2.6%",
-        "previous": "2.2%",
-        "actual": null
-      },
       {
         "country": "JPY",
         "title": "BOJ Policy Rate",
