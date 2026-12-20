@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-20T17:54:01.398557+09:00",
-  "generated_at_utc": "2026-12-20T08:54:02.593549+00:00",
+  "generated_at_jst": "2026-12-20T23:58:46.856375+09:00",
+  "generated_at_utc": "2026-12-20T14:58:48.107344+00:00",
   "judgment": {
     "signal": "買い",
     "overall_score": 0.437,
@@ -113,6 +113,16 @@
   "calendar": {
     "caution_window_hours": 3,
     "display_window_hours": 48,
-    "events": []
+    "events": [
+      {
+        "country": "USD",
+        "title": "ADP Weekly Employment Change",
+        "impact": "Low",
+        "time": "2026-12-22T08:15:00-05:00",
+        "forecast": "",
+        "previous": "1.3K",
+        "actual": null
+      }
+    ]
   }
 }
