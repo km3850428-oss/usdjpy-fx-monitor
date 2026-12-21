@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2026-12-21T07:57:59.861407+09:00",
-  "generated_at_utc": "2026-12-20T22:58:01.556718+00:00",
+  "generated_at_jst": "2026-12-21T10:48:42.206817+09:00",
+  "generated_at_utc": "2026-12-21T01:48:43.514317+00:00",
   "judgment": {
     "signal": "買い",
-    "overall_score": 0.445,
-    "technical_score": 0.89,
+    "overall_score": 0.446,
+    "technical_score": 0.892,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
       "SMA20(160.64) > SMA50(159.29) でゴールデンクロス状態（買い要因）",
-      "RSI14=63.4で中立圏",
+      "RSI14=63.5で中立圏",
       "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 161.61199951171875,
-      "sma20": 160.64194946289064,
-      "sma50": 159.28645965576172,
+      "price": 161.625,
+      "sma20": 160.6425994873047,
+      "sma50": 159.28671966552736,
       "sma200": null,
-      "rsi14": 63.39672837902182,
-      "macd": 0.7464616282640861,
-      "macd_signal": 0.7080675583135807,
-      "bb_upper": 162.644172057198,
-      "bb_mid": 160.64194946289064,
-      "bb_lower": 158.63972686858327,
-      "atr14": 0.8318156874972474
+      "rsi14": 63.499910771934076,
+      "macd": 0.7474926808925773,
+      "macd_signal": 0.7082661157282737,
+      "bb_upper": 162.64615609163604,
+      "bb_mid": 160.6425994873047,
+      "bb_lower": 158.63904288297334,
+      "atr14": 0.8359088836044154
     }
   },
   "fundamental": {
@@ -146,6 +146,15 @@
         "title": "API Weekly Statistical Bulletin",
         "impact": "Low",
         "time": "2026-12-22T16:30:00-05:00",
+        "forecast": "",
+        "previous": "",
+        "actual": null
+      },
+      {
+        "country": "JPY",
+        "title": "Monetary Policy Meeting Minutes",
+        "impact": "Low",
+        "time": "2026-12-22T18:50:00-05:00",
         "forecast": "",
         "previous": "",
         "actual": null
