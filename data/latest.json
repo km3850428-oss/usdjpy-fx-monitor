@@ -1,30 +1,30 @@
 {
-  "generated_at_jst": "2026-12-23T01:20:53.682275+09:00",
-  "generated_at_utc": "2026-12-22T16:20:54.420628+00:00",
+  "generated_at_jst": "2026-12-23T06:44:59.538581+09:00",
+  "generated_at_utc": "2026-12-22T21:45:00.452377+00:00",
   "judgment": {
     "signal": "買い",
-    "overall_score": 0.442,
-    "technical_score": 0.885,
+    "overall_score": 0.449,
+    "technical_score": 0.898,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
       "SMA20(160.78) > SMA50(159.35) でゴールデンクロス状態（買い要因）",
-      "RSI14=63.1で中立圏",
+      "RSI14=63.9で中立圏",
       "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 161.6269989013672,
-      "sma20": 160.77679901123048,
-      "sma50": 159.35017944335937,
+      "price": 161.68099975585938,
+      "sma20": 160.77949905395508,
+      "sma50": 159.35125946044923,
       "sma200": null,
-      "rsi14": 63.08521905375096,
-      "macd": 0.7253476154479301,
-      "macd_signal": 0.7125247356063227,
-      "bb_upper": 162.6764870662923,
-      "bb_mid": 160.77679901123048,
-      "bb_lower": 158.87711095616865,
+      "rsi14": 63.86807297785899,
+      "macd": 0.7296553759202595,
+      "macd_signal": 0.7133862877007886,
+      "bb_upper": 162.68442138611246,
+      "bb_mid": 160.77949905395508,
+      "bb_lower": 158.8745767217977,
       "atr14": 0.8178032603714309
     }
   },
@@ -115,15 +115,6 @@
     "display_window_hours": 48,
     "events": [
       {
-        "country": "USD",
-        "title": "API Weekly Statistical Bulletin",
-        "impact": "Low",
-        "time": "2026-12-22T16:30:00-05:00",
-        "forecast": "",
-        "previous": "",
-        "actual": null
-      },
-      {
         "country": "JPY",
         "title": "Monetary Policy Meeting Minutes",
         "impact": "Low",
@@ -173,7 +164,7 @@
         "title": "Durable Goods Orders m/m",
         "impact": "Low",
         "time": "2026-12-23T08:30:00-05:00",
-        "forecast": "-0.5%",
+        "forecast": "-0.7%",
         "previous": "0.2%",
         "actual": null
       },
@@ -209,7 +200,7 @@
         "title": "Crude Oil Inventories",
         "impact": "Low",
         "time": "2026-12-23T10:30:00-05:00",
-        "forecast": "",
+        "forecast": "-0.9M",
         "previous": "-2.1M",
         "actual": null
       },
@@ -218,7 +209,7 @@
         "title": "Natural Gas Storage",
         "impact": "Low",
         "time": "2026-12-23T12:00:00-05:00",
-        "forecast": "",
+        "forecast": "-100B",
         "previous": "-55B",
         "actual": null
       },
