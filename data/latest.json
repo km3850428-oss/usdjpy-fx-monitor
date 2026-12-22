@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2026-12-22T03:25:36.960362+09:00",
-  "generated_at_utc": "2026-12-21T18:25:38.036977+00:00",
+  "generated_at_jst": "2026-12-22T10:07:28.187023+09:00",
+  "generated_at_utc": "2026-12-22T01:07:28.866778+00:00",
   "judgment": {
     "signal": "買い",
-    "overall_score": 0.447,
-    "technical_score": 0.895,
+    "overall_score": 0.45,
+    "technical_score": 0.9,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(160.64) > SMA50(159.29) でゴールデンクロス状態（買い要因）",
-      "RSI14=63.7で中立圏",
+      "SMA20(160.78) > SMA50(159.35) でゴールデンクロス状態（買い要因）",
+      "RSI14=64.0で中立圏",
       "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 161.64700317382812,
-      "sma20": 160.6436996459961,
-      "sma50": 159.28715972900392,
+      "price": 161.6909942626953,
+      "sma20": 160.77999877929688,
+      "sma50": 159.35145935058594,
       "sma200": null,
-      "rsi14": 63.67331160363501,
-      "macd": 0.7492479198304522,
-      "macd_signal": 0.7086171635158487,
-      "bb_upper": 162.64955042274548,
-      "bb_mid": 160.6436996459961,
-      "bb_lower": 158.6378488692467,
-      "atr14": 0.8509093631663573
+      "rsi14": 64.01509970202022,
+      "macd": 0.7304526585168389,
+      "macd_signal": 0.7135457442201045,
+      "bb_upper": 162.6859218566857,
+      "bb_mid": 160.77999877929688,
+      "bb_lower": 158.87407570190805,
+      "atr14": 0.7981608391939756
     }
   },
   "fundamental": {
@@ -256,6 +256,24 @@
         "time": "2026-12-23T12:00:00-05:00",
         "forecast": "",
         "previous": "-55B",
+        "actual": null
+      },
+      {
+        "country": "JPY",
+        "title": "SPPI y/y",
+        "impact": "Low",
+        "time": "2026-12-23T18:50:00-05:00",
+        "forecast": "4.0%",
+        "previous": "4.2%",
+        "actual": null
+      },
+      {
+        "country": "JPY",
+        "title": "BOJ Gov Ueda Speaks",
+        "impact": "High",
+        "time": "2026-12-23T20:05:00-05:00",
+        "forecast": "",
+        "previous": "",
         "actual": null
       }
     ]
