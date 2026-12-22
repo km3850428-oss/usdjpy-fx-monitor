@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2026-12-22T17:14:05.795554+09:00",
-  "generated_at_utc": "2026-12-22T08:14:06.886508+00:00",
+  "generated_at_jst": "2026-12-23T01:20:53.682275+09:00",
+  "generated_at_utc": "2026-12-22T16:20:54.420628+00:00",
   "judgment": {
     "signal": "買い",
-    "overall_score": 0.435,
-    "technical_score": 0.869,
+    "overall_score": 0.442,
+    "technical_score": 0.885,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(160.77) > SMA50(159.35) でゴールデンクロス状態（買い要因）",
-      "RSI14=62.1で中立圏",
+      "SMA20(160.78) > SMA50(159.35) でゴールデンクロス状態（買い要因）",
+      "RSI14=63.1で中立圏",
       "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 161.55999755859375,
-      "sma20": 160.7734489440918,
-      "sma50": 159.3488394165039,
+      "price": 161.6269989013672,
+      "sma20": 160.77679901123048,
+      "sma50": 159.35017944335937,
       "sma200": null,
-      "rsi14": 62.140174544339594,
-      "macd": 0.7200027789873786,
-      "macd_signal": 0.7114557683142124,
-      "bb_upper": 162.667050664484,
-      "bb_mid": 160.7734489440918,
-      "bb_lower": 158.87984722369958,
-      "atr14": 0.8115177291911854
+      "rsi14": 63.08521905375096,
+      "macd": 0.7253476154479301,
+      "macd_signal": 0.7125247356063227,
+      "bb_upper": 162.6764870662923,
+      "bb_mid": 160.77679901123048,
+      "bb_lower": 158.87711095616865,
+      "atr14": 0.8178032603714309
     }
   },
   "fundamental": {
@@ -114,33 +114,6 @@
     "caution_window_hours": 3,
     "display_window_hours": 48,
     "events": [
-      {
-        "country": "USD",
-        "title": "ADP Weekly Employment Change",
-        "impact": "Low",
-        "time": "2026-12-22T08:15:00-05:00",
-        "forecast": "",
-        "previous": "1.3K",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "CB Consumer Confidence",
-        "impact": "Medium",
-        "time": "2026-12-22T10:00:00-05:00",
-        "forecast": "101.6",
-        "previous": "103.3",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Richmond Manufacturing Index",
-        "impact": "Low",
-        "time": "2026-12-22T10:00:00-05:00",
-        "forecast": "4",
-        "previous": "3",
-        "actual": null
-      },
       {
         "country": "USD",
         "title": "API Weekly Statistical Bulletin",
@@ -265,6 +238,15 @@
         "time": "2026-12-23T20:05:00-05:00",
         "forecast": "",
         "previous": "",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Unemployment Claims",
+        "impact": "Low",
+        "time": "2026-12-24T08:30:00-05:00",
+        "forecast": "190K",
+        "previous": "181K",
         "actual": null
       }
     ]
