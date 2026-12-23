@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2026-12-23T06:44:59.538581+09:00",
-  "generated_at_utc": "2026-12-22T21:45:00.452377+00:00",
+  "generated_at_jst": "2026-12-23T10:53:00.568197+09:00",
+  "generated_at_utc": "2026-12-23T01:53:02.089086+00:00",
   "judgment": {
-    "signal": "買い",
-    "overall_score": 0.449,
-    "technical_score": 0.898,
+    "signal": "待ち",
+    "overall_score": 0.115,
+    "technical_score": 0.23,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(160.78) > SMA50(159.35) でゴールデンクロス状態（買い要因）",
-      "RSI14=63.9で中立圏",
-      "MACDがシグナルを上抜け（買い要因）"
+      "SMA20(160.90) > SMA50(159.42) でゴールデンクロス状態（買い要因）",
+      "RSI14=63.8で中立圏",
+      "MACDがシグナルを下抜け（売り要因）"
     ],
     "indicators": {
-      "price": 161.68099975585938,
-      "sma20": 160.77949905395508,
-      "sma50": 159.35125946044923,
+      "price": 161.67799377441406,
+      "sma20": 160.90084915161134,
+      "sma50": 159.41859924316407,
       "sma200": null,
-      "rsi14": 63.86807297785899,
-      "macd": 0.7296553759202595,
-      "macd_signal": 0.7133862877007886,
-      "bb_upper": 162.68442138611246,
-      "bb_mid": 160.77949905395508,
-      "bb_lower": 158.8745767217977,
-      "atr14": 0.8178032603714309
+      "rsi14": 63.80099135559314,
+      "macd": 0.7036730028467559,
+      "macd_signal": 0.7115773075299597,
+      "bb_upper": 162.70530985543093,
+      "bb_mid": 160.90084915161134,
+      "bb_lower": 159.09638844779175,
+      "atr14": 0.7706845809529284
     }
   },
   "fundamental": {
@@ -114,15 +114,6 @@
     "caution_window_hours": 3,
     "display_window_hours": 48,
     "events": [
-      {
-        "country": "JPY",
-        "title": "Monetary Policy Meeting Minutes",
-        "impact": "Low",
-        "time": "2026-12-22T18:50:00-05:00",
-        "forecast": "",
-        "previous": "",
-        "actual": null
-      },
       {
         "country": "USD",
         "title": "Core PCE Price Index m/m",
@@ -238,6 +229,24 @@
         "time": "2026-12-24T08:30:00-05:00",
         "forecast": "190K",
         "previous": "181K",
+        "actual": null
+      },
+      {
+        "country": "JPY",
+        "title": "Tokyo Core CPI y/y",
+        "impact": "Medium",
+        "time": "2026-12-24T18:30:00-05:00",
+        "forecast": "3.2%",
+        "previous": "2.9%",
+        "actual": null
+      },
+      {
+        "country": "JPY",
+        "title": "Unemployment Rate",
+        "impact": "Low",
+        "time": "2026-12-24T18:30:00-05:00",
+        "forecast": "2.4%",
+        "previous": "2.4%",
         "actual": null
       }
     ]
