@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2026-12-24T01:08:18.672224+09:00",
-  "generated_at_utc": "2026-12-23T16:08:20.435541+00:00",
+  "generated_at_jst": "2026-12-24T06:43:45.107502+09:00",
+  "generated_at_utc": "2026-12-23T21:43:46.130625+00:00",
   "judgment": {
     "signal": "買い",
-    "overall_score": 0.466,
-    "technical_score": 0.932,
+    "overall_score": 0.46,
+    "technical_score": 0.92,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
       "SMA20(160.91) > SMA50(159.42) でゴールデンクロス状態（買い要因）",
-      "RSI14=65.9で中立圏",
+      "RSI14=65.2で中立圏",
       "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 161.91700744628906,
-      "sma20": 160.91279983520508,
-      "sma50": 159.42337951660156,
+      "price": 161.8300018310547,
+      "sma20": 160.90844955444337,
+      "sma50": 159.42163940429688,
       "sma200": null,
-      "rsi14": 65.92408301536254,
-      "macd": 0.7227396205461787,
-      "macd_signal": 0.7153906310698444,
-      "bb_upper": 162.74192905504034,
-      "bb_mid": 160.91279983520508,
-      "bb_lower": 159.0836706153698,
-      "atr14": 0.7878278304646471
+      "rsi14": 65.21315545835077,
+      "macd": 0.7157990016671079,
+      "macd_signal": 0.7140025072940301,
+      "bb_upper": 162.72791090705005,
+      "bb_mid": 160.90844955444337,
+      "bb_lower": 159.08898820183668,
+      "atr14": 0.7890419941086203
     }
   },
   "fundamental": {
@@ -114,15 +114,6 @@
     "caution_window_hours": 3,
     "display_window_hours": 48,
     "events": [
-      {
-        "country": "USD",
-        "title": "Natural Gas Storage",
-        "impact": "Low",
-        "time": "2026-12-23T12:00:00-05:00",
-        "forecast": "-100B",
-        "previous": "-55B",
-        "actual": null
-      },
       {
         "country": "JPY",
         "title": "SPPI y/y",
