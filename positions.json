@@ -1,5 +1,5 @@
 {
-  "next_id": 38,
+  "next_id": 39,
   "open": [
     {
       "id": 30,
@@ -63,6 +63,15 @@
       "take_profit": 164.156,
       "atr_at_entry": 0.877,
       "opened_at": "2026-12-18T22:31:03.842193+09:00"
+    },
+    {
+      "id": 38,
+      "direction": "買い",
+      "entry_price": 161.917,
+      "stop_loss": 160.735,
+      "take_profit": 164.28,
+      "atr_at_entry": 0.788,
+      "opened_at": "2026-12-24T01:08:18.672224+09:00"
     }
   ],
   "closed": [

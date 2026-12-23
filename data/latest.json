@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2026-12-23T17:03:23.543484+09:00",
-  "generated_at_utc": "2026-12-23T08:03:25.226574+00:00",
+  "generated_at_jst": "2026-12-24T01:08:18.672224+09:00",
+  "generated_at_utc": "2026-12-23T16:08:20.435541+00:00",
   "judgment": {
-    "signal": "待ち",
-    "overall_score": 0.12,
-    "technical_score": 0.24,
+    "signal": "買い",
+    "overall_score": 0.466,
+    "technical_score": 0.932,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(160.90) > SMA50(159.42) でゴールデンクロス状態（買い要因）",
-      "RSI14=64.4で中立圏",
-      "MACDがシグナルを下抜け（売り要因）"
+      "SMA20(160.91) > SMA50(159.42) でゴールデンクロス状態（買い要因）",
+      "RSI14=65.9で中立圏",
+      "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 161.73300170898438,
-      "sma20": 160.90359954833986,
-      "sma50": 159.41969940185547,
+      "price": 161.91700744628906,
+      "sma20": 160.91279983520508,
+      "sma50": 159.42337951660156,
       "sma200": null,
-      "rsi14": 64.38475812201835,
-      "macd": 0.7080611001914008,
-      "macd_signal": 0.7124549269988887,
-      "bb_upper": 162.71320813472335,
-      "bb_mid": 160.90359954833986,
-      "bb_lower": 159.09399096195637,
-      "atr14": 0.774970120852482
+      "rsi14": 65.92408301536254,
+      "macd": 0.7227396205461787,
+      "macd_signal": 0.7153906310698444,
+      "bb_upper": 162.74192905504034,
+      "bb_mid": 160.91279983520508,
+      "bb_lower": 159.0836706153698,
+      "atr14": 0.7878278304646471
     }
   },
   "fundamental": {
@@ -116,87 +116,6 @@
     "events": [
       {
         "country": "USD",
-        "title": "Core PCE Price Index m/m",
-        "impact": "High",
-        "time": "2026-12-23T08:30:00-05:00",
-        "forecast": "0.2%",
-        "previous": "0.3%",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Final GDP q/q",
-        "impact": "High",
-        "time": "2026-12-23T08:30:00-05:00",
-        "forecast": "4.3%",
-        "previous": "4.3%",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Final GDP Price Index q/q",
-        "impact": "Medium",
-        "time": "2026-12-23T08:30:00-05:00",
-        "forecast": "1.9%",
-        "previous": "1.9%",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Core Durable Goods Orders m/m",
-        "impact": "Low",
-        "time": "2026-12-23T08:30:00-05:00",
-        "forecast": "0.4%",
-        "previous": "0.5%",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Durable Goods Orders m/m",
-        "impact": "Low",
-        "time": "2026-12-23T08:30:00-05:00",
-        "forecast": "-0.7%",
-        "previous": "0.2%",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Personal Income m/m",
-        "impact": "Low",
-        "time": "2026-12-23T08:30:00-05:00",
-        "forecast": "0.3%",
-        "previous": "0.7%",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Personal Spending m/m",
-        "impact": "Low",
-        "time": "2026-12-23T08:30:00-05:00",
-        "forecast": "0.3%",
-        "previous": "0.3%",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "New Home Sales",
-        "impact": "Low",
-        "time": "2026-12-23T10:00:00-05:00",
-        "forecast": "655K",
-        "previous": "701K",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Crude Oil Inventories",
-        "impact": "Low",
-        "time": "2026-12-23T10:30:00-05:00",
-        "forecast": "-0.9M",
-        "previous": "-2.1M",
-        "actual": null
-      },
-      {
-        "country": "USD",
         "title": "Natural Gas Storage",
         "impact": "Low",
         "time": "2026-12-23T12:00:00-05:00",
@@ -220,15 +139,6 @@
         "time": "2026-12-23T20:05:00-05:00",
         "forecast": "",
         "previous": "",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Unemployment Claims",
-        "impact": "Low",
-        "time": "2026-12-24T08:30:00-05:00",
-        "forecast": "190K",
-        "previous": "181K",
         "actual": null
       },
       {
@@ -256,6 +166,15 @@
         "time": "2026-12-25T00:00:00-05:00",
         "forecast": "0.5%",
         "previous": "-10.0%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Bank Holiday",
+        "impact": "Holiday",
+        "time": "2026-12-25T08:00:00-05:00",
+        "forecast": "",
+        "previous": "",
         "actual": null
       }
     ]
