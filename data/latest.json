@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2026-12-24T06:43:45.107502+09:00",
-  "generated_at_utc": "2026-12-23T21:43:46.130625+00:00",
+  "generated_at_jst": "2026-12-24T11:04:41.858466+09:00",
+  "generated_at_utc": "2026-12-24T02:04:44.209661+00:00",
   "judgment": {
-    "signal": "買い",
-    "overall_score": 0.46,
-    "technical_score": 0.92,
+    "signal": "待ち",
+    "overall_score": 0.116,
+    "technical_score": 0.233,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(160.91) > SMA50(159.42) でゴールデンクロス状態（買い要因）",
-      "RSI14=65.2で中立圏",
-      "MACDがシグナルを上抜け（買い要因）"
+      "SMA20(161.02) > SMA50(159.49) でゴールデンクロス状態（買い要因）",
+      "RSI14=64.0で中立圏",
+      "MACDがシグナルを下抜け（売り要因）"
     ],
     "indicators": {
-      "price": 161.8300018310547,
-      "sma20": 160.90844955444337,
-      "sma50": 159.42163940429688,
+      "price": 161.74099731445312,
+      "sma20": 161.02369918823243,
+      "sma50": 159.49289916992188,
       "sma200": null,
-      "rsi14": 65.21315545835077,
-      "macd": 0.7157990016671079,
-      "macd_signal": 0.7140025072940301,
-      "bb_upper": 162.72791090705005,
-      "bb_mid": 160.90844955444337,
-      "bb_lower": 159.08898820183668,
-      "atr14": 0.7890419941086203
+      "rsi14": 63.976716903486285,
+      "macd": 0.6753893209790363,
+      "macd_signal": 0.7034575966364168,
+      "bb_upper": 162.67331118998428,
+      "bb_mid": 161.02369918823243,
+      "bb_lower": 159.37408718648058,
+      "atr14": 0.7496834738634934
     }
   },
   "fundamental": {
@@ -114,24 +114,6 @@
     "caution_window_hours": 3,
     "display_window_hours": 48,
     "events": [
-      {
-        "country": "JPY",
-        "title": "SPPI y/y",
-        "impact": "Low",
-        "time": "2026-12-23T18:50:00-05:00",
-        "forecast": "4.0%",
-        "previous": "4.2%",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "BOJ Gov Ueda Speaks",
-        "impact": "High",
-        "time": "2026-12-23T20:05:00-05:00",
-        "forecast": "",
-        "previous": "",
-        "actual": null
-      },
       {
         "country": "JPY",
         "title": "Tokyo Core CPI y/y",
