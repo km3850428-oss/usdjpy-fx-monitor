@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-25T17:44:33.442356+09:00",
-  "generated_at_utc": "2026-12-25T08:44:34.105879+00:00",
+  "generated_at_jst": "2026-12-26T01:07:42.802562+09:00",
+  "generated_at_utc": "2026-12-25T16:07:43.702194+00:00",
   "judgment": {
     "signal": "待ち",
     "overall_score": 0.12,
@@ -113,16 +113,6 @@
   "calendar": {
     "caution_window_hours": 3,
     "display_window_hours": 48,
-    "events": [
-      {
-        "country": "USD",
-        "title": "Bank Holiday",
-        "impact": "Holiday",
-        "time": "2026-12-25T08:00:00-05:00",
-        "forecast": "",
-        "previous": "",
-        "actual": null
-      }
-    ]
+    "events": []
   }
 }
