@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2026-12-25T06:45:55.800045+09:00",
-  "generated_at_utc": "2026-12-24T21:45:56.677800+00:00",
+  "generated_at_jst": "2026-12-25T10:59:46.723061+09:00",
+  "generated_at_utc": "2026-12-25T01:59:48.557679+00:00",
   "judgment": {
     "signal": "待ち",
-    "overall_score": 0.13,
-    "technical_score": 0.26,
+    "overall_score": 0.128,
+    "technical_score": 0.255,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(161.03) > SMA50(159.50) でゴールデンクロス状態（買い要因）",
-      "RSI14=65.6で中立圏",
+      "SMA20(161.16) > SMA50(159.57) でゴールデンクロス状態（買い要因）",
+      "RSI14=65.3で中立圏",
       "MACDがシグナルを下抜け（売り要因）"
     ],
     "indicators": {
-      "price": 161.92599487304688,
-      "sma20": 161.0329490661621,
-      "sma50": 159.49659912109374,
+      "price": 161.88600158691406,
+      "sma20": 161.15734939575196,
+      "sma50": 159.56911926269532,
       "sma200": null,
-      "rsi14": 65.58701808451683,
-      "macd": 0.690146960980826,
-      "macd_signal": 0.7064091246367747,
-      "bb_upper": 162.7014626522878,
-      "bb_mid": 161.0329490661621,
-      "bb_lower": 159.3644354800364,
-      "atr14": 0.7619689788858148
+      "rsi14": 65.30041292595799,
+      "macd": 0.6655960341581988,
+      "macd_signal": 0.6967452412200406,
+      "bb_upper": 162.63542221253252,
+      "bb_mid": 161.15734939575196,
+      "bb_lower": 159.6792765789714,
+      "atr14": 0.7191695733037082
     }
   },
   "fundamental": {
@@ -114,24 +114,6 @@
     "caution_window_hours": 3,
     "display_window_hours": 48,
     "events": [
-      {
-        "country": "JPY",
-        "title": "Tokyo Core CPI y/y",
-        "impact": "Medium",
-        "time": "2026-12-24T18:30:00-05:00",
-        "forecast": "3.2%",
-        "previous": "2.9%",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "Unemployment Rate",
-        "impact": "Low",
-        "time": "2026-12-24T18:30:00-05:00",
-        "forecast": "2.4%",
-        "previous": "2.4%",
-        "actual": null
-      },
       {
         "country": "JPY",
         "title": "Housing Starts y/y",
