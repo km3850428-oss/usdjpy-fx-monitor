@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-27T19:50:43.968757+09:00",
-  "generated_at_utc": "2026-12-27T10:50:45.204340+00:00",
+  "generated_at_jst": "2026-12-28T02:12:03.885237+09:00",
+  "generated_at_utc": "2026-12-27T17:12:05.573201+00:00",
   "judgment": {
     "signal": "待ち",
     "overall_score": 0.122,
@@ -157,6 +157,24 @@
         "time": "2026-12-28T08:30:00-05:00",
         "forecast": "0.5%",
         "previous": "0.9%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "HPI m/m",
+        "impact": "Low",
+        "time": "2026-12-29T09:00:00-05:00",
+        "forecast": "0.1%",
+        "previous": "0.0%",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "S&P/CS Composite-20 HPI y/y",
+        "impact": "Low",
+        "time": "2026-12-29T09:00:00-05:00",
+        "forecast": "2.4%",
+        "previous": "2.6%",
         "actual": null
       }
     ]
