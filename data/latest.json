@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-28T18:03:10.697358+09:00",
-  "generated_at_utc": "2026-12-28T09:03:13.377283+00:00",
+  "generated_at_jst": "2026-12-29T05:28:46.373104+09:00",
+  "generated_at_utc": "2026-12-28T20:28:47.723801+00:00",
   "judgment": {
     "signal": "待ち",
     "overall_score": 0.167,
@@ -11,21 +11,21 @@
   "technical": {
     "reasons": [
       "SMA20(161.20) > SMA50(159.59) でゴールデンクロス状態（買い要因）",
-      "RSI14=72.1で買われすぎ水準（売り/待ち要因）",
+      "RSI14=71.4で買われすぎ水準（売り/待ち要因）",
       "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 162.81300354003906,
-      "sma20": 161.2036994934082,
-      "sma50": 159.5876593017578,
+      "price": 162.69200134277344,
+      "sma20": 161.19764938354493,
+      "sma50": 159.5852392578125,
       "sma200": null,
-      "rsi14": 72.08984933804696,
-      "macd": 0.7395439641131816,
-      "macd_signal": 0.7115336280459329,
-      "bb_upper": 162.82880589927683,
-      "bb_mid": 161.2036994934082,
-      "bb_lower": 159.5785930875396,
-      "atr14": 0.7850204530695694
+      "rsi14": 71.3584188761371,
+      "macd": 0.7298913671803007,
+      "macd_signal": 0.7096031086593567,
+      "bb_upper": 162.79824547304025,
+      "bb_mid": 161.19764938354493,
+      "bb_lower": 159.5970532940496,
+      "atr14": 0.7865201740517123
     }
   },
   "fundamental": {
@@ -116,24 +116,6 @@
     "events": [
       {
         "country": "USD",
-        "title": "Goods Trade Balance",
-        "impact": "Low",
-        "time": "2026-12-28T08:30:00-05:00",
-        "forecast": "-145.7B",
-        "previous": "-149.5B",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Prelim Wholesale Inventories m/m",
-        "impact": "Low",
-        "time": "2026-12-28T08:30:00-05:00",
-        "forecast": "0.5%",
-        "previous": "0.9%",
-        "actual": null
-      },
-      {
-        "country": "USD",
         "title": "HPI m/m",
         "impact": "Low",
         "time": "2026-12-29T09:00:00-05:00",
@@ -155,6 +137,33 @@
         "title": "API Weekly Statistical Bulletin",
         "impact": "Low",
         "time": "2026-12-29T16:30:00-05:00",
+        "forecast": "",
+        "previous": "",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Chicago PMI",
+        "impact": "Low",
+        "time": "2026-12-30T09:45:00-05:00",
+        "forecast": "56.1",
+        "previous": "57.4",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Crude Oil Inventories",
+        "impact": "Low",
+        "time": "2026-12-30T10:30:00-05:00",
+        "forecast": "",
+        "previous": "0.8M",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "FOMC Meeting Minutes",
+        "impact": "High",
+        "time": "2026-12-30T14:00:00-05:00",
         "forecast": "",
         "previous": "",
         "actual": null
