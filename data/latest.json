@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2026-12-28T06:42:54.482145+09:00",
-  "generated_at_utc": "2026-12-27T21:42:55.416146+00:00",
+  "generated_at_jst": "2026-12-28T10:50:36.759891+09:00",
+  "generated_at_utc": "2026-12-28T01:50:38.045223+00:00",
   "judgment": {
     "signal": "待ち",
-    "overall_score": 0.122,
-    "technical_score": 0.243,
+    "overall_score": 0.152,
+    "technical_score": 0.304,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(161.03) > SMA50(159.49) でゴールデンクロス状態（買い要因）",
-      "RSI14=64.6で中立圏",
+      "SMA20(161.17) > SMA50(159.58) でゴールデンクロス状態（買い要因）",
+      "RSI14=68.2で中立圏",
       "MACDがシグナルを下抜け（売り要因）"
     ],
     "indicators": {
-      "price": 161.8090057373047,
-      "sma20": 161.027099609375,
-      "sma50": 159.4942593383789,
+      "price": 162.23699951171875,
+      "sma20": 161.17489929199218,
+      "sma50": 159.5761392211914,
       "sma200": null,
-      "rsi14": 64.58427874318622,
-      "macd": 0.6808057371383143,
-      "macd_signal": 0.7045297532533705,
-      "bb_upper": 162.68320489203228,
-      "bb_mid": 161.027099609375,
-      "bb_lower": 159.37099432671772,
-      "atr14": 0.7612571477895914
+      "rsi14": 68.22741743732504,
+      "macd": 0.6935949248169777,
+      "macd_signal": 0.7023438201866921,
+      "bb_upper": 162.69707722098482,
+      "bb_mid": 161.17489929199218,
+      "bb_lower": 159.65272136299953,
+      "atr14": 0.7411623336499266
     }
   },
   "fundamental": {
@@ -114,33 +114,6 @@
     "caution_window_hours": 3,
     "display_window_hours": 48,
     "events": [
-      {
-        "country": "JPY",
-        "title": "BOJ Summary of Opinions",
-        "impact": "Low",
-        "time": "2026-12-27T18:50:00-05:00",
-        "forecast": "",
-        "previous": "",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "Prelim Industrial Production m/m",
-        "impact": "Low",
-        "time": "2026-12-27T18:50:00-05:00",
-        "forecast": "1.3%",
-        "previous": "-1.6%",
-        "actual": null
-      },
-      {
-        "country": "JPY",
-        "title": "Retail Sales y/y",
-        "impact": "Low",
-        "time": "2026-12-27T18:50:00-05:00",
-        "forecast": "2.7%",
-        "previous": "3.6%",
-        "actual": null
-      },
       {
         "country": "USD",
         "title": "Goods Trade Balance",
