@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-30T04:25:41.007232+09:00",
-  "generated_at_utc": "2026-12-29T19:25:42.283339+00:00",
+  "generated_at_jst": "2026-12-30T10:01:19.609139+09:00",
+  "generated_at_utc": "2026-12-30T01:01:20.646611+00:00",
   "judgment": {
     "signal": "待ち",
     "overall_score": 0.167,
@@ -10,22 +10,22 @@
   },
   "technical": {
     "reasons": [
-      "SMA20(161.32) > SMA50(159.67) でゴールデンクロス状態（買い要因）",
-      "RSI14=71.9で買われすぎ水準（売り/待ち要因）",
+      "SMA20(161.46) > SMA50(159.75) でゴールデンクロス状態（買い要因）",
+      "RSI14=71.6で買われすぎ水準（売り/待ち要因）",
       "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 162.71499633789062,
-      "sma20": 161.31609878540038,
-      "sma50": 159.66771911621095,
+      "price": 162.66200256347656,
+      "sma20": 161.4620491027832,
+      "sma50": 159.74785919189452,
       "sma200": null,
-      "rsi14": 71.87704779585061,
-      "macd": 0.7135158934457877,
-      "macd_signal": 0.7003662456558206,
-      "bb_upper": 162.75116929675303,
-      "bb_mid": 161.31609878540038,
-      "bb_lower": 159.88102827404774,
-      "atr14": 0.7968034763765023
+      "rsi14": 71.57529308337874,
+      "macd": 0.7292539221421634,
+      "macd_signal": 0.704451718165325,
+      "bb_upper": 162.7523713698938,
+      "bb_mid": 161.4620491027832,
+      "bb_lower": 160.1717268356726,
+      "atr14": 0.7511795514834879
     }
   },
   "fundamental": {
@@ -116,15 +116,6 @@
     "events": [
       {
         "country": "USD",
-        "title": "API Weekly Statistical Bulletin",
-        "impact": "Low",
-        "time": "2026-12-29T16:30:00-05:00",
-        "forecast": "",
-        "previous": "",
-        "actual": null
-      },
-      {
-        "country": "USD",
         "title": "Chicago PMI",
         "impact": "Low",
         "time": "2026-12-30T09:45:00-05:00",
@@ -137,7 +128,7 @@
         "title": "Crude Oil Inventories",
         "impact": "Low",
         "time": "2026-12-30T10:30:00-05:00",
-        "forecast": "-0.5M",
+        "forecast": "0.5M",
         "previous": "0.8M",
         "actual": null
       },
@@ -173,8 +164,17 @@
         "title": "Natural Gas Storage",
         "impact": "Low",
         "time": "2026-12-31T10:30:00-05:00",
-        "forecast": "",
+        "forecast": "-92B",
         "previous": "-101B",
+        "actual": null
+      },
+      {
+        "country": "JPY",
+        "title": "Bank Holiday",
+        "impact": "Holiday",
+        "time": "2026-12-31T19:00:00-05:00",
+        "forecast": "",
+        "previous": "",
         "actual": null
       }
     ]
