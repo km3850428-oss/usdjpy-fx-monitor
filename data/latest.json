@@ -1,30 +1,30 @@
 {
-  "generated_at_jst": "2026-12-30T17:49:47.170742+09:00",
-  "generated_at_utc": "2026-12-30T08:49:49.269644+00:00",
+  "generated_at_jst": "2026-12-31T01:42:26.616750+09:00",
+  "generated_at_utc": "2026-12-30T16:42:28.421471+00:00",
   "judgment": {
-    "signal": "買い",
-    "overall_score": 0.492,
-    "technical_score": 0.983,
+    "signal": "待ち",
+    "overall_score": 0.479,
+    "technical_score": 0.959,
     "fundamental_score": 0.0,
-    "override_reason": null
+    "override_reason": "重要指標発表が近いためスコアに関わらず待ちと判定"
   },
   "technical": {
     "reasons": [
       "SMA20(161.45) > SMA50(159.74) でゴールデンクロス状態（買い要因）",
-      "RSI14=69.0で中立圏",
+      "RSI14=67.5で中立圏",
       "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 162.468994140625,
-      "sma20": 161.45239868164063,
-      "sma50": 159.7439990234375,
+      "price": 162.3800048828125,
+      "sma20": 161.44794921875,
+      "sma50": 159.74221923828125,
       "sma200": null,
-      "rsi14": 69.00389448543133,
-      "macd": 0.7138572388377611,
-      "macd_signal": 0.7013723815044446,
-      "bb_upper": 162.70733522988743,
-      "bb_mid": 161.45239868164063,
-      "bb_lower": 160.19746213339383,
+      "rsi14": 67.51905844589734,
+      "macd": 0.7067583806646951,
+      "macd_signal": 0.6999526098698314,
+      "bb_upper": 162.68825505950662,
+      "bb_mid": 161.44794921875,
+      "bb_lower": 160.2076433779934,
       "atr14": 0.7916077131045817
     }
   },
@@ -32,9 +32,9 @@
     "reasons": [
       "FRED APIキー未設定のため金利差の自動評価をスキップ",
       "関連ニュース見出しにドル/円方向を示すキーワードなし（中立）",
-      "直近の重要指標発表なし"
+      "今後3時間以内の重要指標: USD FOMC Meeting Minutes (12/30 14:00 UTC)"
     ],
-    "has_upcoming_event": false
+    "has_upcoming_event": true
   },
   "news": {
     "items": [
@@ -116,24 +116,6 @@
     "events": [
       {
         "country": "USD",
-        "title": "Chicago PMI",
-        "impact": "Low",
-        "time": "2026-12-30T09:45:00-05:00",
-        "forecast": "56.2",
-        "previous": "57.4",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Crude Oil Inventories",
-        "impact": "Low",
-        "time": "2026-12-30T10:30:00-05:00",
-        "forecast": "0.5M",
-        "previous": "0.8M",
-        "actual": null
-      },
-      {
-        "country": "USD",
         "title": "FOMC Meeting Minutes",
         "impact": "High",
         "time": "2026-12-30T14:00:00-05:00",
@@ -173,6 +155,15 @@
         "title": "Bank Holiday",
         "impact": "Holiday",
         "time": "2026-12-31T19:00:00-05:00",
+        "forecast": "",
+        "previous": "",
+        "actual": null
+      },
+      {
+        "country": "USD",
+        "title": "Bank Holiday",
+        "impact": "Holiday",
+        "time": "2027-01-01T08:00:00-05:00",
         "forecast": "",
         "previous": "",
         "actual": null
