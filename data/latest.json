@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2026-12-31T07:35:21.373598+09:00",
-  "generated_at_utc": "2026-12-30T22:35:24.067083+00:00",
+  "generated_at_jst": "2026-12-31T12:16:04.307759+09:00",
+  "generated_at_utc": "2026-12-31T03:16:05.811785+00:00",
   "judgment": {
     "signal": "買い",
-    "overall_score": 0.476,
-    "technical_score": 0.951,
+    "overall_score": 0.467,
+    "technical_score": 0.933,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(161.45) > SMA50(159.74) でゴールデンクロス状態（買い要因）",
-      "RSI14=67.1で中立圏",
+      "SMA20(161.55) > SMA50(159.83) でゴールデンクロス状態（買い要因）",
+      "RSI14=66.0で中立圏",
       "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 162.3520050048828,
-      "sma20": 161.44654922485353,
-      "sma50": 159.74165924072267,
+      "price": 162.38600158691406,
+      "sma20": 161.54954833984374,
+      "sma50": 159.83169891357423,
       "sma200": null,
-      "rsi14": 67.06499208516783,
-      "macd": 0.7045247721688668,
-      "macd_signal": 0.6995058881706657,
-      "bb_upper": 162.6824808489452,
-      "bb_mid": 161.44654922485353,
-      "bb_lower": 160.21061760076185,
-      "atr14": 0.7916077131045817
+      "rsi14": 66.00113018530229,
+      "macd": 0.7240685780649585,
+      "macd_signal": 0.7093194622517345,
+      "bb_upper": 162.86556036046946,
+      "bb_mid": 161.54954833984374,
+      "bb_lower": 160.23353631921802,
+      "atr14": 0.766462144007467
     }
   },
   "fundamental": {
@@ -114,15 +114,6 @@
     "caution_window_hours": 3,
     "display_window_hours": 48,
     "events": [
-      {
-        "country": "JPY",
-        "title": "Bank Holiday",
-        "impact": "Holiday",
-        "time": "2026-12-30T19:00:00-05:00",
-        "forecast": "",
-        "previous": "",
-        "actual": null
-      },
       {
         "country": "USD",
         "title": "Unemployment Claims",
