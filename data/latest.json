@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2026-12-31T20:46:05.401859+09:00",
-  "generated_at_utc": "2026-12-31T11:46:06.227429+00:00",
+  "generated_at_jst": "2027-01-01T04:15:55.243958+09:00",
+  "generated_at_utc": "2026-12-31T19:15:57.199595+00:00",
   "judgment": {
-    "signal": "買い",
-    "overall_score": 0.483,
-    "technical_score": 0.966,
+    "signal": "待ち",
+    "overall_score": 0.167,
+    "technical_score": 0.333,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(161.56) > SMA50(159.83) でゴールデンクロス状態（買い要因）",
-      "RSI14=68.0で中立圏",
+      "SMA20(161.58) > SMA50(159.84) でゴールデンクロス状態（買い要因）",
+      "RSI14=73.4で買われすぎ水準（売り/待ち要因）",
       "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 162.5050048828125,
-      "sma20": 161.55549850463868,
-      "sma50": 159.83407897949218,
+      "price": 162.92799377441406,
+      "sma20": 161.57664794921874,
+      "sma50": 159.8425387573242,
       "sma200": null,
-      "rsi14": 67.95265839292988,
-      "macd": 0.7335617184785121,
-      "macd_signal": 0.7112180903344452,
-      "bb_upper": 162.88840205184954,
-      "bb_mid": 161.55549850463868,
-      "bb_lower": 160.22259495742782,
-      "atr14": 0.766462144007467
+      "rsi14": 73.43454930786203,
+      "macd": 0.7673044220820486,
+      "macd_signal": 0.7179666310551525,
+      "bb_upper": 162.98431389998802,
+      "bb_mid": 161.57664794921874,
+      "bb_lower": 160.16898199844945,
+      "atr14": 0.7807487302239849
     }
   },
   "fundamental": {
@@ -114,24 +114,6 @@
     "caution_window_hours": 3,
     "display_window_hours": 48,
     "events": [
-      {
-        "country": "USD",
-        "title": "Unemployment Claims",
-        "impact": "Low",
-        "time": "2026-12-31T08:30:00-05:00",
-        "forecast": "188K",
-        "previous": "181K",
-        "actual": null
-      },
-      {
-        "country": "USD",
-        "title": "Natural Gas Storage",
-        "impact": "Low",
-        "time": "2026-12-31T10:30:00-05:00",
-        "forecast": "-92B",
-        "previous": "-101B",
-        "actual": null
-      },
       {
         "country": "JPY",
         "title": "Bank Holiday",
