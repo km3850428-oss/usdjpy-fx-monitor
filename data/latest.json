@@ -1,31 +1,31 @@
 {
-  "generated_at_jst": "2027-01-02T08:01:10.759988+09:00",
-  "generated_at_utc": "2027-01-01T23:01:12.277143+00:00",
+  "generated_at_jst": "2027-01-02T13:09:36.242442+09:00",
+  "generated_at_utc": "2027-01-02T04:09:38.034084+00:00",
   "judgment": {
     "signal": "買い",
-    "overall_score": 0.481,
-    "technical_score": 0.962,
+    "overall_score": 0.472,
+    "technical_score": 0.944,
     "fundamental_score": 0.0,
     "override_reason": null
   },
   "technical": {
     "reasons": [
-      "SMA20(161.65) > SMA50(159.92) でゴールデンクロス状態（買い要因）",
-      "RSI14=67.7で中立圏",
+      "SMA20(161.55) > SMA50(159.83) でゴールデンクロス状態（買い要因）",
+      "RSI14=66.6で中立圏",
       "MACDがシグナルを上抜け（買い要因）"
     ],
     "indicators": {
-      "price": 162.5500030517578,
-      "sma20": 161.65019836425782,
-      "sma50": 159.92087890625,
+      "price": 162.427001953125,
+      "sma20": 161.5515983581543,
+      "sma50": 159.83251892089845,
       "sma200": null,
-      "rsi14": 67.69722164564655,
-      "macd": 0.7227108252375558,
-      "macd_signal": 0.7124863506163344,
-      "bb_upper": 162.96017125990267,
-      "bb_mid": 161.65019836425782,
-      "bb_lower": 160.34022546861297,
-      "atr14": 0.7520696950084416
+      "rsi14": 66.63808400624669,
+      "macd": 0.7273137934042211,
+      "macd_signal": 0.7099361449361122,
+      "bb_upper": 162.8732124462653,
+      "bb_mid": 161.5515983581543,
+      "bb_lower": 160.2299842700433,
+      "atr14": 0.7763945122976234
     }
   },
   "fundamental": {
@@ -113,6 +113,16 @@
   "calendar": {
     "caution_window_hours": 3,
     "display_window_hours": 48,
-    "events": []
+    "events": [
+      {
+        "country": "USD",
+        "title": "President Trump Speaks",
+        "impact": "Medium",
+        "time": "2027-01-02T09:00:00-05:00",
+        "forecast": "",
+        "previous": "",
+        "actual": null
+      }
+    ]
   }
 }
